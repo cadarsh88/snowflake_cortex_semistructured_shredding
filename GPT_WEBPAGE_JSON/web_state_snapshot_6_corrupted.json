@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "snapshot_id": "08e2b877-b9ae-43b9-8c2d-4585f871ca26",
+    "generated_at": "2026-02-27T09:25:00",
+    "environment": "dev",
+    "schema_version": "1.0"
+  },
+  "webpage": {
+    "page_id": "enterprise_dashboard",
+    "user_session": {
+      "user_id": "user_2",
+      "role": "analyst",
+      "region": "EU"
+    },
+    "tabs": {
+      "sales": {
+        "entity": "sales",
+        "sections": {
+          "pipeline": [
+            {
+              "deal_id": "DEAL-1122",
+              "stage": "proposal",
+              "amount": 210769.91,
+              "probability": 0.7,
+              "expected_close_date": "2026-03-14"
+            },
+            {
+              "deal_id": "DEAL-1876",
+              "stage": "lost",
+              "amount": 170275.09,
+              "probability": 0.58,
+              "expected_close_date": "2026-03-10"
+            }
+          ],
+          "regional_summary": {
+            "IN": 336105.03,
+            "US": 111242.67,
+            "EU": 262323.89
+          }
+        }
+      },
+      "finance": {
+        "entity": "sales",
+        "sections": {
+          "revenue": {
+            "mtm": 492161.42,
+            "ytd": 147097.73,
+            "currency": "USD"
+          },
+          "expenses": [
+            {
+              "category": "infra",
+              "amount": 212171.19,
+              "approved": true
+            },
+            {
+              "category": "salary",
+              "amount": 85206.67,
+              "approved": true
+            },
+            {
+              "category": "marketing",
+              "amount": 77470.35,
+              "approved": true
+            },
+            {
+              "category": "misc",
+              "amount": 83496.07,
+              "approved": false
+            },
+            {
+              "category": "marketing",
+              "amount": 484025.27,
+              "approved": true
+            }
+          ]
+        }
+      },
+      "operations": {
+        "entity": "operations",
+        "sections": {
+          "servers": [
+            {
+              "server_id": "SRV-8",
+              "cpu_usage": 50.91,
+              "memory_usage": 45.34,
+              "status": "healthy"
+            },
+            {
+              "server_id": "SRV-19",
+              "cpu_usage": 53.04,
+              "memory_usage": 74.39,
+              "status": "warning"
+            },
+            {
+              "server_id": "SRV-13",
+              "cpu_usage": 75.53,
+              "memory_usage": 24.67,
+              "status": "healthy"
+            },
+            {
+              "server_id": "SRV-16",
+              "cpu_usage": 61.85,
+              "memory_usage": 89.31,
+              "status": "critical"
+            }
+          ],
+          "incidents": [
+            {
+              "incident_id": "dd1334d5-446a-4f6c-98c6-f089a2c9a0cf",
+              "severity": "medium",
+              "resolved": true,
+              "resolution_time_minutes": 20
+            },
+            {
+              "incident_id": "b410febb-f1b6-4836-a81f-3b3aae39b51c",
+              "severity": "low",
+              "resolved": false,
+              "resolution_time_minutes": null
+            }
+          ]
+        }
+      },
+      "customer": {
+        "entity": "customer",
+        "sections": {
+          "active_users": 1149,
+          "new_signups": 26,
+          "tickets": [
+            {
+              "ticket_id": "TCK-15403",
+              "priority": "P2",
+              "status": "open",
+              "satisfaction_score": 4.2
+            },
+            {
+              "ticket_id": "TCK-19661",
+              "priority": "P3",
+              "status": "in_progress",
+              "satisfaction_score": 3.1
+            },
+            {
+              "ticket_id": "TCK-10452",
+              "priority": "P3",
+              "status": "open",
+              "satisfaction_score": null
+            },
+            {
+              "ticket_id": "TCK-10349",
+              "priority": "P2",
+              "status": "in_progress",
+              "satisfaction_score": 1.0
+            }
+          ]
+        }
+      },
+      "analytics": {
+        "entity": "analytics",
+        "sections": {
+          "kpis": {
+            "conversion_rate": 0.1352,
+            "bounce_rate": 0.5351,
+            "avg_session_time_sec": 137
+          },
+          "models": [
+            {
+              "model_id": "ML-162",
+              "accuracy": 0.851,
+              "drift_score": 0.293,
+              "status": "retrain"
+            },
+            {
+              "model_id": "ML-129",
+              "accuracy": 0.8995,
+              "drift_score": 0.582,
+              "status": "monitor"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

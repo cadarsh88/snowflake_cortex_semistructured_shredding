@@ -1,0 +1,2750 @@
+{
+  "feed_version": "2.0",
+  "feed_id": "FEED-0011",
+  "generated_at": "2025-02-27T13:45:00Z",
+  "schema_version": "2025-01",
+  "source": "dashboard-state-emitter",
+  "environment": "production",
+  "tabs": {
+    "page_meta": {
+      "entity": "page_meta",
+      "snapshot_id": "SNAP-0011",
+      "snapshot_at": "2025-02-27T13:45:00Z",
+      "snapshot_date": "2025-02-27",
+      "snapshot_hour": 13,
+      "snapshot_minute": 45,
+      "page_id": "DASHBOARD-MAIN",
+      "page_version": "4.2.1",
+      "page_title": "Operations Command Centre",
+      "active_tab": "users",
+      "session": {
+        "session_id": "SES-4890334",
+        "user_id": "USR-5935",
+        "user_role": "sales_manager",
+        "org_id": "ORG-10042",
+        "org_name": "Acme Global Ltd",
+        "tenant_tier": "professional",
+        "locale": "hi-IN",
+        "timezone": "America/New_York",
+        "theme": "dark",
+        "ip_country": "IN",
+        "browser": "Safari 17",
+        "device": "desktop",
+        "screen_resolution": "1280x800",
+        "session_start": "2025-02-27T10:45:00Z",
+        "last_activity": "2025-02-27T13:44:11Z",
+        "page_load_ms": 857,
+        "api_latency_ms": 782
+      },
+      "data_freshness": {
+        "last_etl_run": "2025-02-27T13:44:00Z",
+        "etl_status": "failed",
+        "stale_entities": null,
+        "lag_seconds": 332
+      },
+      "feature_flags": {
+        "new_charts_enabled": true,
+        "beta_forecasting": false,
+        "realtime_alerts": true,
+        "dark_mode_v2": null
+      }
+    },
+    "overview_kpis": {
+      "entity": "overview_kpis",
+      "as_of": "2025-02-27T13:45:00Z",
+      "period": {
+        "current_month": "February 2025",
+        "current_quarter": "Q1 2025",
+        "fiscal_year": "FY2025",
+        "mtd_days": 27,
+        "qtd_days": 58
+      },
+      "revenue": {
+        "mrr": 1215197.64,
+        "mrr_prev_month": 1220880.08,
+        "mrr_growth_pct": -0.47,
+        "arr": 14582371.68,
+        "arr_target": 16915551.15,
+        "arr_attainment_pct": 84.97,
+        "new_mrr": 72911.86,
+        "expansion_mrr": null,
+        "contraction_mrr": 12151.98,
+        "churned_mrr": 47028.15,
+        "currency": "USD"
+      },
+      "customers": {
+        "total_accounts": 415,
+        "new_this_month": 9,
+        "churned_this_month": 0,
+        "net_new": 13,
+        "enterprise_accounts": 47,
+        "nrr_pct": 104.9,
+        "gross_churn_pct": 3.87,
+        "csat_score": 4.14,
+        "nps": 62,
+        "nps_responses": 239
+      },
+      "product": {
+        "dau": 18745.07,
+        "mau": 64226,
+        "dau_mau_ratio": null,
+        "feature_adoption": {
+          "reporting": 79.89,
+          "api": 42.5,
+          "integrations": 57.94,
+          "mobile_app": 31.42
+        },
+        "avg_session_min": 4.71,
+        "p95_load_ms": null,
+        "error_rate_pct": 1.9
+      },
+      "operational": {
+        "open_support_tickets": 154.97,
+        "p1_incidents": 0,
+        "sla_compliance_pct": 93.03,
+        "on_time_delivery_pct": 98.7,
+        "inventory_health_pct": null
+      },
+      "sparklines": {
+        "mrr_30d": [
+          1154438,
+          1117982,
+          1142286,
+          1166590,
+          1190894,
+          1105830,
+          1239502,
+          1117982,
+          1166590,
+          1093678,
+          1178742,
+          1130134,
+          1215198,
+          1178742,
+          1154438,
+          1154438,
+          1203046,
+          1142286,
+          1215198,
+          1130134,
+          1166590,
+          1130134,
+          1227350,
+          1227350,
+          1215198,
+          1117982,
+          1178742,
+          1166590,
+          1190894,
+          1142286
+        ],
+        "dau_7d": [
+          17361,
+          18650,
+          18669,
+          17934,
+          17387,
+          19249,
+          19007
+        ],
+        "tickets_7d": [
+          174,
+          169,
+          158,
+          178,
+          110,
+          135,
+          143
+        ]
+      }
+    },
+    "sales_pipeline": {
+      "entity": "sales_pipeline",
+      "as_of": "2025-02-27T13:45:00Z",
+      "summary": {
+        "total_pipeline_value": 8745888.76,
+        "weighted_pipeline": 3989021,
+        "total_deals": 14,
+        "avg_deal_size": 559504,
+        "avg_sales_cycle_days": 55,
+        "win_rate_pct": 28.58,
+        "pipeline_coverage_ratio": null,
+        "forecast_this_quarter": 1410812,
+        "forecast_confidence": "medium"
+      },
+      "by_stage": {
+        "prospecting": {
+          "count": 1,
+          "total_value": 772000,
+          "avg_days_in_stage": null
+        },
+        "qualification": {
+          "count": 2,
+          "total_value": 2680000,
+          "avg_days_in_stage": 28.29
+        },
+        "demo": {
+          "count": 7,
+          "total_value": 8846000,
+          "avg_days_in_stage": 7.3
+        },
+        "proposal": {
+          "count": 2,
+          "total_value": 1686000,
+          "avg_days_in_stage": 20.12
+        },
+        "negotiation": {
+          "count": 2,
+          "total_value": 1397000,
+          "avg_days_in_stage": 29.9
+        },
+        "closed_won": {
+          "count": 0,
+          "total_value": 0,
+          "avg_days_in_stage": null
+        },
+        "closed_lost": {
+          "count": 0,
+          "total_value": 0,
+          "avg_days_in_stage": null
+        }
+      },
+      "by_rep": {
+        "Priya_K": {
+          "deal_count": 1,
+          "pipeline_value": 1613000,
+          "quota_attainment_pct": null,
+          "quota_usd": 308904,
+          "ytd_closed": null
+        },
+        "Liam_S": {
+          "deal_count": 2,
+          "pipeline_value": 1596000,
+          "quota_attainment_pct": 114.58,
+          "quota_usd": 498716,
+          "ytd_closed": 974550
+        },
+        "Amara_O": {
+          "deal_count": 1,
+          "pipeline_value": 107000,
+          "quota_attainment_pct": 38.03,
+          "quota_usd": 581395,
+          "ytd_closed": 546210
+        },
+        "Ethan_W": {
+          "deal_count": 4,
+          "pipeline_value": 4364000,
+          "quota_attainment_pct": 111.89,
+          "quota_usd": 714955,
+          "ytd_closed": 851667
+        },
+        "Sofia_M": {
+          "deal_count": 0,
+          "pipeline_value": 0,
+          "quota_attainment_pct": null,
+          "quota_usd": 370517,
+          "ytd_closed": 163956
+        },
+        "Hiroshi_T": {
+          "deal_count": 1,
+          "pipeline_value": 351000,
+          "quota_attainment_pct": 50.61,
+          "quota_usd": 320267,
+          "ytd_closed": 991548
+        },
+        "Lucas_G": {
+          "deal_count": 3,
+          "pipeline_value": 5664000,
+          "quota_attainment_pct": 60.89,
+          "quota_usd": 295774,
+          "ytd_closed": 773262
+        },
+        "Fatima_H": {
+          "deal_count": 2,
+          "pipeline_value": 1686000,
+          "quota_attainment_pct": 119.82,
+          "quota_usd": 355858,
+          "ytd_closed": 774060
+        }
+      },
+      "by_region": {
+        "north_america": {
+          "deal_count": 6,
+          "pipeline_value": 458072
+        },
+        "emea": {
+          "deal_count": 7,
+          "pipeline_value": 1003099
+        },
+        "apac": {
+          "deal_count": 4,
+          "pipeline_value": 1253667
+        },
+        "latam": {
+          "deal_count": 3,
+          "pipeline_value": 1772454
+        },
+        "india_sub_continent": {
+          "deal_count": 7,
+          "pipeline_value": 442924
+        }
+      },
+      "deals": [
+        {
+          "deal_id": "DEAL-87235",
+          "account_name": "Initech",
+          "account_id": "ACC-6570",
+          "owner": "Fatima H",
+          "stage": "Proposal",
+          "amount": null,
+          "probability_pct": 55,
+          "weighted_value": 135000,
+          "close_date": "2025-02-15",
+          "days_in_stage": null,
+          "is_stalled": false,
+          "next_step": "Contract sent",
+          "last_activity_at": "2025-02-27T09:45:00Z",
+          "product_line": "Platform",
+          "region": "APAC",
+          "source": "Outbound SDR",
+          "competitor": null,
+          "arr_impact": 132786,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": true
+          }
+        },
+        {
+          "deal_id": "DEAL-44391",
+          "account_name": "Soylent",
+          "account_id": "ACC-4401",
+          "owner": "Lucas G",
+          "stage": "Demo",
+          "amount": 1187000,
+          "probability_pct": 35,
+          "weighted_value": 851000,
+          "close_date": "2025-05-15",
+          "days_in_stage": 35,
+          "is_stalled": false,
+          "next_step": "Legal review",
+          "last_activity_at": "2025-02-16T12:45:00Z",
+          "product_line": "Enterprise Suite",
+          "region": "North America",
+          "source": "Website",
+          "competitor": null,
+          "arr_impact": 351391,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": true
+          }
+        },
+        {
+          "deal_id": "DEAL-56774",
+          "account_name": null,
+          "account_id": "ACC-7545",
+          "owner": "Priya K",
+          "stage": "Qualification",
+          "amount": 1613000,
+          "probability_pct": 20,
+          "weighted_value": 358000,
+          "close_date": "2025-03-23",
+          "days_in_stage": 23,
+          "is_stalled": false,
+          "next_step": "Schedule demo",
+          "last_activity_at": "2025-02-26T13:45:00Z",
+          "product_line": "Enterprise Suite",
+          "region": "LATAM",
+          "source": "Outbound SDR",
+          "competitor": "CompetitorY",
+          "arr_impact": 346469,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": true
+          }
+        },
+        {
+          "deal_id": "DEAL-71567",
+          "account_name": "Nakatomi",
+          "account_id": "ACC-2364",
+          "owner": "Liam S",
+          "stage": "Negotiation",
+          "amount": 209000,
+          "probability_pct": 75,
+          "weighted_value": 891000,
+          "close_date": "2025-05-29",
+          "days_in_stage": 22,
+          "is_stalled": false,
+          "next_step": "Send proposal",
+          "last_activity_at": "2025-02-15T15:45:00Z",
+          "product_line": "Professional Services",
+          "region": "EMEA",
+          "source": "Website",
+          "competitor": "CompetitorY",
+          "arr_impact": 90119,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": false
+          }
+        },
+        {
+          "deal_id": "DEAL-70849",
+          "account_name": "Tyrell Corp",
+          "account_id": "ACC-4974",
+          "owner": "Liam S",
+          "stage": "Demo",
+          "amount": 1387000,
+          "probability_pct": 35,
+          "weighted_value": 753000,
+          "close_date": "2025-02-03",
+          "days_in_stage": 6,
+          "is_stalled": false,
+          "next_step": "Exec call",
+          "last_activity_at": "2025-02-11T07:45:00Z",
+          "product_line": "API Credits",
+          "region": "EMEA",
+          "source": "Partner",
+          "competitor": null,
+          "arr_impact": 352990,
+          "flags": {
+            "multi_year": true,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": false
+          }
+        },
+        {
+          "deal_id": "DEAL-32744",
+          "account_name": "Globex Corp",
+          "account_id": "ACC-8429",
+          "owner": "Ethan W",
+          "stage": "Negotiation",
+          "amount": 1188000,
+          "probability_pct": null,
+          "weighted_value": null,
+          "close_date": "2025-02-17",
+          "days_in_stage": 19,
+          "is_stalled": true,
+          "next_step": null,
+          "last_activity_at": "2025-02-26T03:45:00Z",
+          "product_line": "API Credits",
+          "region": "India Sub-continent",
+          "source": "Referral",
+          "competitor": null,
+          "arr_impact": 399062,
+          "flags": {
+            "multi_year": false,
+            "expansion": true,
+            "at_risk": null,
+            "executive_sponsor": true
+          }
+        },
+        {
+          "deal_id": "DEAL-84618",
+          "account_name": "Pied Piper",
+          "account_id": "ACC-6214",
+          "owner": "Amara O",
+          "stage": "Demo",
+          "amount": 107000,
+          "probability_pct": 35,
+          "weighted_value": 736000,
+          "close_date": "2025-04-20",
+          "days_in_stage": 26,
+          "is_stalled": true,
+          "next_step": "Contract sent",
+          "last_activity_at": "2025-02-18T20:45:00Z",
+          "product_line": "Enterprise Suite",
+          "region": "LATAM",
+          "source": "Referral",
+          "competitor": null,
+          "arr_impact": 199630,
+          "flags": {
+            "multi_year": true,
+            "expansion": false,
+            "at_risk": true,
+            "executive_sponsor": true
+          }
+        },
+        {
+          "deal_id": "DEAL-70180",
+          "account_name": "Initech",
+          "account_id": "ACC-6389",
+          "owner": "Lucas G",
+          "stage": "Demo",
+          "amount": 2059000,
+          "probability_pct": 35,
+          "weighted_value": 453000,
+          "close_date": "2025-05-12",
+          "days_in_stage": 31,
+          "is_stalled": true,
+          "next_step": "Schedule demo",
+          "last_activity_at": "2025-02-07T17:45:00Z",
+          "product_line": "Analytics Add-on",
+          "region": "APAC",
+          "source": "Website",
+          "competitor": "CompetitorY",
+          "arr_impact": 321480,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": true
+          }
+        },
+        {
+          "deal_id": "DEAL-87688",
+          "account_name": "Initech",
+          "account_id": "ACC-7551",
+          "owner": "Ethan W",
+          "stage": "Prospecting",
+          "amount": 772000,
+          "probability_pct": 10,
+          "weighted_value": 516000,
+          "close_date": "2025-04-02",
+          "days_in_stage": 2,
+          "is_stalled": true,
+          "next_step": "Legal review",
+          "last_activity_at": "2025-02-07T14:45:00Z",
+          "product_line": "API Credits",
+          "region": "India Sub-continent",
+          "source": null,
+          "competitor": null,
+          "arr_impact": 428604,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": null
+          }
+        },
+        {
+          "deal_id": "DEAL-18845",
+          "account_name": "Vandelay Ind",
+          "account_id": "ACC-7797",
+          "owner": "Lucas G",
+          "stage": "Demo",
+          "amount": 2418000,
+          "probability_pct": 35,
+          "weighted_value": null,
+          "close_date": "2025-04-26",
+          "days_in_stage": 2,
+          "is_stalled": true,
+          "next_step": "Legal review",
+          "last_activity_at": null,
+          "product_line": "API Credits",
+          "region": "India Sub-continent",
+          "source": "Referral",
+          "competitor": null,
+          "arr_impact": 445101,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": true,
+            "executive_sponsor": false
+          }
+        },
+        {
+          "deal_id": "DEAL-95060",
+          "account_name": null,
+          "account_id": "ACC-2295",
+          "owner": "Fatima H",
+          "stage": "Proposal",
+          "amount": 1686000,
+          "probability_pct": 55,
+          "weighted_value": 474000,
+          "close_date": "2025-03-24",
+          "days_in_stage": 10,
+          "is_stalled": false,
+          "next_step": "Schedule demo",
+          "last_activity_at": "2025-02-14T21:45:00Z",
+          "product_line": "Professional Services",
+          "region": "APAC",
+          "source": "Website",
+          "competitor": "Legacy CRM",
+          "arr_impact": 124023,
+          "flags": {
+            "multi_year": true,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": false
+          }
+        },
+        {
+          "deal_id": "DEAL-14665",
+          "account_name": "Soylent",
+          "account_id": "ACC-1890",
+          "owner": "Ethan W",
+          "stage": "Demo",
+          "amount": 1337000,
+          "probability_pct": null,
+          "weighted_value": 406000,
+          "close_date": "2025-06-10",
+          "days_in_stage": null,
+          "is_stalled": false,
+          "next_step": null,
+          "last_activity_at": "2025-02-17T04:45:00Z",
+          "product_line": "Analytics Add-on",
+          "region": "India Sub-continent",
+          "source": null,
+          "competitor": null,
+          "arr_impact": 46433,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": false,
+            "executive_sponsor": true
+          }
+        },
+        {
+          "deal_id": "DEAL-68237",
+          "account_name": "Initech",
+          "account_id": "ACC-2817",
+          "owner": "Ethan W",
+          "stage": "Qualification",
+          "amount": 1067000,
+          "probability_pct": 20,
+          "weighted_value": null,
+          "close_date": "2025-02-17",
+          "days_in_stage": 13,
+          "is_stalled": true,
+          "next_step": null,
+          "last_activity_at": "2025-02-09T00:45:00Z",
+          "product_line": "Platform",
+          "region": "India Sub-continent",
+          "source": "Website",
+          "competitor": null,
+          "arr_impact": null,
+          "flags": {
+            "multi_year": false,
+            "expansion": false,
+            "at_risk": null,
+            "executive_sponsor": null
+          }
+        },
+        {
+          "deal_id": "DEAL-24681",
+          "account_name": null,
+          "account_id": "ACC-3600",
+          "owner": "Hiroshi T",
+          "stage": "Demo",
+          "amount": 351000,
+          "probability_pct": 35,
+          "weighted_value": 1107000,
+          "close_date": "2025-02-12",
+          "days_in_stage": 18,
+          "is_stalled": false,
+          "next_step": "Schedule demo",
+          "last_activity_at": "2025-02-18T01:45:00Z",
+          "product_line": "Analytics Add-on",
+          "region": "LATAM",
+          "source": "Referral",
+          "competitor": "CompetitorY",
+          "arr_impact": 180721,
+          "flags": {
+            "multi_year": false,
+            "expansion": true,
+            "at_risk": true,
+            "executive_sponsor": true
+          }
+        }
+      ],
+      "leaderboard": [
+        {
+          "rank": 1,
+          "rep": "Hiroshi T",
+          "closed_won_mtd": 275230,
+          "attainment_pct": 23.08
+        },
+        {
+          "rank": 2,
+          "rep": "Liam S",
+          "closed_won_mtd": 532622,
+          "attainment_pct": 133.2
+        },
+        {
+          "rank": 3,
+          "rep": "Amara O",
+          "closed_won_mtd": 423369,
+          "attainment_pct": 70.34
+        },
+        {
+          "rank": 4,
+          "rep": "Fatima H",
+          "closed_won_mtd": 1266092,
+          "attainment_pct": 101.31
+        },
+        {
+          "rank": 5,
+          "rep": "Lucas G",
+          "closed_won_mtd": 178767,
+          "attainment_pct": 71.14
+        },
+        {
+          "rank": 6,
+          "rep": "Ethan W",
+          "closed_won_mtd": 118022,
+          "attainment_pct": 91.94
+        },
+        {
+          "rank": 7,
+          "rep": "Priya K",
+          "closed_won_mtd": 780500,
+          "attainment_pct": 85.63
+        },
+        {
+          "rank": 8,
+          "rep": "Sofia M",
+          "closed_won_mtd": 826988,
+          "attainment_pct": 83.23
+        }
+      ],
+      "recent_activity": [
+        {
+          "activity_id": "ACT-700630",
+          "type": "note",
+          "deal_id": "DEAL-87688",
+          "rep": "Lucas G",
+          "occurred_at": "2025-02-26T18:45:00Z",
+          "notes": "Budget approved"
+        },
+        {
+          "activity_id": "ACT-375450",
+          "type": "deal_won",
+          "deal_id": "DEAL-44391",
+          "rep": "Amara O",
+          "occurred_at": "2025-02-25T17:45:00Z",
+          "notes": "Budget approved"
+        },
+        {
+          "activity_id": "ACT-812569",
+          "type": "meeting",
+          "deal_id": "DEAL-84618",
+          "rep": "Hiroshi T",
+          "occurred_at": "2025-02-26T23:45:00Z",
+          "notes": null
+        },
+        {
+          "activity_id": "ACT-339249",
+          "type": "email",
+          "deal_id": null,
+          "rep": "Fatima H",
+          "occurred_at": "2025-02-26T14:45:00Z",
+          "notes": "Positive call, moving forward"
+        },
+        {
+          "activity_id": "ACT-361324",
+          "type": "meeting",
+          "deal_id": "DEAL-56774",
+          "rep": "Priya K",
+          "occurred_at": "2025-02-25T18:45:00Z",
+          "notes": "Positive call, moving forward"
+        },
+        {
+          "activity_id": "ACT-461525",
+          "type": "contract_sent",
+          "deal_id": "DEAL-68237",
+          "rep": "Sofia M",
+          "occurred_at": "2025-02-26T23:45:00Z",
+          "notes": null
+        },
+        {
+          "activity_id": "ACT-551284",
+          "type": "deal_won",
+          "deal_id": "DEAL-68237",
+          "rep": "Priya K",
+          "occurred_at": "2025-02-27T04:45:00Z",
+          "notes": "Budget approved"
+        },
+        {
+          "activity_id": "ACT-294414",
+          "type": "email",
+          "deal_id": "DEAL-87688",
+          "rep": "Ethan W",
+          "occurred_at": "2025-02-25T13:45:00Z",
+          "notes": null
+        }
+      ]
+    },
+    "inventory": {
+      "entity": "inventory",
+      "as_of": "2025-02-27T13:45:00Z",
+      "summary": {
+        "total_skus": 10,
+        "total_units_on_hand": 33736,
+        "total_inventory_value": 7470179.89,
+        "skus_below_reorder": 2,
+        "skus_in_stockout": 0,
+        "skus_overstocked": 1,
+        "fill_rate_pct": 88.8,
+        "inventory_turns_annual": 5.4,
+        "avg_days_of_supply": 46.7,
+        "shrinkage_pct": 0.17,
+        "dead_stock_value": null
+      },
+      "by_warehouse": {
+        "WH-01": {
+          "units": 9838,
+          "capacity_pct": 44.6,
+          "pending_receipts": 10,
+          "pending_shipments": 7
+        },
+        "WH-02": {
+          "units": 18445,
+          "capacity_pct": 72.0,
+          "pending_receipts": 4,
+          "pending_shipments": 3
+        },
+        "WH-03": {
+          "units": 16411,
+          "capacity_pct": 92.1,
+          "pending_receipts": 11,
+          "pending_shipments": 1
+        },
+        "WH-04": {
+          "units": 8802,
+          "capacity_pct": 75.8,
+          "pending_receipts": 7,
+          "pending_shipments": 29
+        }
+      },
+      "by_category": {
+        "Electronics": {
+          "skus": 1,
+          "units": 18368,
+          "value": 346737
+        },
+        "Accessories": {
+          "skus": 1,
+          "units": 1133,
+          "value": 288179
+        },
+        "Networking": {
+          "skus": 2,
+          "units": 7435,
+          "value": null
+        },
+        "Storage": {
+          "skus": 1,
+          "units": 3525,
+          "value": 190935
+        },
+        "Peripherals": {
+          "skus": 1,
+          "units": 14770,
+          "value": 221932
+        }
+      },
+      "items": [
+        {
+          "sku": "SKU-A1001",
+          "product_name": "Mechanical Keyboard",
+          "category": "Accessories",
+          "warehouse_id": "WH-03",
+          "on_hand_units": 4753,
+          "reserved_units": 32,
+          "available_units": 4581,
+          "on_order_units": 341,
+          "reorder_point": 995,
+          "reorder_qty": 2912,
+          "max_stock": 7549,
+          "days_of_supply": 89.2,
+          "avg_daily_demand": 18.6,
+          "last_received_date": "2025-02-19",
+          "next_po_date": "2025-03-21",
+          "unit_cost": 55.41,
+          "selling_price": 22.39,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": false,
+          "abc_class": "B",
+          "velocity": "slow",
+          "supplier": {
+            "supplier_id": "SUP-433",
+            "name": "Bright Components",
+            "lead_time_days": 20,
+            "reliability_score": null,
+            "last_order_status": "delivered"
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": false,
+            "serialized": true,
+            "lot_tracked": true
+          },
+          "last_count_date": "2024-12-06",
+          "count_variance_pct": null
+        },
+        {
+          "sku": "SKU-B2034",
+          "product_name": null,
+          "category": "Storage",
+          "warehouse_id": "WH-03",
+          "on_hand_units": 5802,
+          "reserved_units": 190,
+          "available_units": 5783,
+          "on_order_units": 2007,
+          "reorder_point": 586,
+          "reorder_qty": 4913,
+          "max_stock": 18880,
+          "days_of_supply": 92.8,
+          "avg_daily_demand": 6.4,
+          "last_received_date": null,
+          "next_po_date": "2025-03-18",
+          "unit_cost": 221.4,
+          "selling_price": 30.41,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": null,
+          "abc_class": "C",
+          "velocity": "medium",
+          "supplier": {
+            "supplier_id": null,
+            "name": "OEM Direct",
+            "lead_time_days": 26,
+            "reliability_score": 91.7,
+            "last_order_status": "in_transit"
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": false,
+            "serialized": false,
+            "lot_tracked": false
+          },
+          "last_count_date": null,
+          "count_variance_pct": null
+        },
+        {
+          "sku": "SKU-C3012",
+          "product_name": "Wireless Headset Pro",
+          "category": "Storage",
+          "warehouse_id": "WH-01",
+          "on_hand_units": 889,
+          "reserved_units": null,
+          "available_units": 847,
+          "on_order_units": 254,
+          "reorder_point": 518,
+          "reorder_qty": 813,
+          "max_stock": 11836,
+          "days_of_supply": 76.1,
+          "avg_daily_demand": 57.0,
+          "last_received_date": null,
+          "next_po_date": "2025-03-26",
+          "unit_cost": 389.45,
+          "selling_price": 172.98,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": null,
+          "abc_class": "A",
+          "velocity": "fast",
+          "supplier": {
+            "supplier_id": "SUP-522",
+            "name": "QuickShip Logistics",
+            "lead_time_days": 42,
+            "reliability_score": 63.9,
+            "last_order_status": null
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": true,
+            "serialized": false,
+            "lot_tracked": false
+          },
+          "last_count_date": "2024-12-01",
+          "count_variance_pct": 3.39
+        },
+        {
+          "sku": "SKU-D4089",
+          "product_name": "LED Ring Light",
+          "category": "Accessories",
+          "warehouse_id": "WH-02",
+          "on_hand_units": 85,
+          "reserved_units": 75,
+          "available_units": null,
+          "on_order_units": 1331,
+          "reorder_point": 599,
+          "reorder_qty": 4030,
+          "max_stock": 5306,
+          "days_of_supply": 59.2,
+          "avg_daily_demand": 23.0,
+          "last_received_date": "2025-01-05",
+          "next_po_date": "2025-03-13",
+          "unit_cost": 29.12,
+          "selling_price": 731.23,
+          "is_below_reorder": true,
+          "is_stockout": false,
+          "is_overstock": false,
+          "abc_class": "A",
+          "velocity": "slow",
+          "supplier": {
+            "supplier_id": "SUP-239",
+            "name": null,
+            "lead_time_days": 28,
+            "reliability_score": 85.7,
+            "last_order_status": null
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": true,
+            "serialized": true,
+            "lot_tracked": true
+          },
+          "last_count_date": "2025-02-01",
+          "count_variance_pct": 0.15
+        },
+        {
+          "sku": "SKU-E5021",
+          "product_name": "NVMe Enclosure",
+          "category": "Electronics",
+          "warehouse_id": "WH-01",
+          "on_hand_units": 7492,
+          "reserved_units": 337,
+          "available_units": 7261,
+          "on_order_units": 1828,
+          "reorder_point": 1200,
+          "reorder_qty": 2663,
+          "max_stock": 15325,
+          "days_of_supply": 104.8,
+          "avg_daily_demand": 312.7,
+          "last_received_date": null,
+          "next_po_date": "2025-03-25",
+          "unit_cost": 333.0,
+          "selling_price": 779.13,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": null,
+          "abc_class": "C",
+          "velocity": "medium",
+          "supplier": {
+            "supplier_id": "SUP-666",
+            "name": null,
+            "lead_time_days": 43,
+            "reliability_score": 63.1,
+            "last_order_status": "in_transit"
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": false,
+            "serialized": false,
+            "lot_tracked": true
+          },
+          "last_count_date": "2025-02-05",
+          "count_variance_pct": -0.62
+        },
+        {
+          "sku": "SKU-F6044",
+          "product_name": "USB-C Hub 7-port",
+          "category": "Accessories",
+          "warehouse_id": "WH-02",
+          "on_hand_units": 511,
+          "reserved_units": 200,
+          "available_units": 483,
+          "on_order_units": 2756,
+          "reorder_point": 987,
+          "reorder_qty": 4414,
+          "max_stock": 6956,
+          "days_of_supply": 114.9,
+          "avg_daily_demand": 214.8,
+          "last_received_date": "2025-01-29",
+          "next_po_date": "2025-03-04",
+          "unit_cost": 359.42,
+          "selling_price": 416.71,
+          "is_below_reorder": true,
+          "is_stockout": false,
+          "is_overstock": false,
+          "abc_class": "C",
+          "velocity": "medium",
+          "supplier": {
+            "supplier_id": "SUP-710",
+            "name": "QuickShip Logistics",
+            "lead_time_days": 4,
+            "reliability_score": 83.7,
+            "last_order_status": "delivered"
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": false,
+            "serialized": true,
+            "lot_tracked": true
+          },
+          "last_count_date": "2025-01-02",
+          "count_variance_pct": 0.68
+        },
+        {
+          "sku": "SKU-G7003",
+          "product_name": "Wireless Headset Pro",
+          "category": "Accessories",
+          "warehouse_id": "WH-04",
+          "on_hand_units": 3731,
+          "reserved_units": 407,
+          "available_units": 3627,
+          "on_order_units": 1149,
+          "reorder_point": 468,
+          "reorder_qty": 1945,
+          "max_stock": 13770,
+          "days_of_supply": 73.2,
+          "avg_daily_demand": 214.9,
+          "last_received_date": "2025-02-04",
+          "next_po_date": "2025-03-19",
+          "unit_cost": 155.38,
+          "selling_price": 669.27,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": true,
+          "abc_class": "B",
+          "velocity": "slow",
+          "supplier": {
+            "supplier_id": "SUP-208",
+            "name": "Bright Components",
+            "lead_time_days": 20,
+            "reliability_score": 61.0,
+            "last_order_status": null
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": false,
+            "serialized": false,
+            "lot_tracked": false
+          },
+          "last_count_date": "2025-01-02",
+          "count_variance_pct": 2.72
+        },
+        {
+          "sku": "SKU-H8091",
+          "product_name": "Portable SSD 1TB",
+          "category": "Electronics",
+          "warehouse_id": "WH-01",
+          "on_hand_units": 1978,
+          "reserved_units": 32,
+          "available_units": 1901,
+          "on_order_units": 1824,
+          "reorder_point": 603,
+          "reorder_qty": null,
+          "max_stock": 11431,
+          "days_of_supply": 74.3,
+          "avg_daily_demand": 51.9,
+          "last_received_date": "2025-01-05",
+          "next_po_date": "2025-03-05",
+          "unit_cost": 393.94,
+          "selling_price": 733.68,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": false,
+          "abc_class": "A",
+          "velocity": "very_slow",
+          "supplier": {
+            "supplier_id": "SUP-237",
+            "name": "QuickShip Logistics",
+            "lead_time_days": null,
+            "reliability_score": null,
+            "last_order_status": "in_transit"
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": false,
+            "serialized": false,
+            "lot_tracked": false
+          },
+          "last_count_date": "2024-12-22",
+          "count_variance_pct": -0.94
+        },
+        {
+          "sku": "SKU-I9017",
+          "product_name": null,
+          "category": "Storage",
+          "warehouse_id": "WH-01",
+          "on_hand_units": 1459,
+          "reserved_units": 223,
+          "available_units": 1210,
+          "on_order_units": 2837,
+          "reorder_point": 244,
+          "reorder_qty": 4821,
+          "max_stock": 11600,
+          "days_of_supply": 33.3,
+          "avg_daily_demand": 50.4,
+          "last_received_date": "2025-01-25",
+          "next_po_date": "2025-03-19",
+          "unit_cost": 234.05,
+          "selling_price": 155.96,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": null,
+          "abc_class": null,
+          "velocity": "slow",
+          "supplier": {
+            "supplier_id": "SUP-367",
+            "name": "FastParts Inc",
+            "lead_time_days": 26,
+            "reliability_score": 69.1,
+            "last_order_status": "delayed"
+          },
+          "flags": {
+            "hazmat": true,
+            "cold_chain": false,
+            "serialized": false,
+            "lot_tracked": true
+          },
+          "last_count_date": "2025-02-22",
+          "count_variance_pct": -2.52
+        },
+        {
+          "sku": "SKU-J0088",
+          "product_name": "Smart Plug 4-pack",
+          "category": "Electronics",
+          "warehouse_id": "WH-02",
+          "on_hand_units": 7036,
+          "reserved_units": null,
+          "available_units": 6832,
+          "on_order_units": 1247,
+          "reorder_point": 1063,
+          "reorder_qty": 1854,
+          "max_stock": 18909,
+          "days_of_supply": 83.0,
+          "avg_daily_demand": 149.8,
+          "last_received_date": "2025-01-21",
+          "next_po_date": "2025-03-09",
+          "unit_cost": 169.79,
+          "selling_price": 810.98,
+          "is_below_reorder": false,
+          "is_stockout": false,
+          "is_overstock": null,
+          "abc_class": "B",
+          "velocity": "slow",
+          "supplier": {
+            "supplier_id": null,
+            "name": "Bright Components",
+            "lead_time_days": 39,
+            "reliability_score": 63.8,
+            "last_order_status": "pending"
+          },
+          "flags": {
+            "hazmat": false,
+            "cold_chain": false,
+            "serialized": false,
+            "lot_tracked": false
+          },
+          "last_count_date": "2024-12-14",
+          "count_variance_pct": 1.44
+        }
+      ],
+      "purchase_orders": [
+        {
+          "po_id": "PO-47143",
+          "supplier_id": "SUP-744",
+          "status": "in_transit",
+          "total_value": null,
+          "line_count": 3,
+          "expected_date": "2025-03-28",
+          "actual_date": "2025-02-24",
+          "is_late": false
+        },
+        {
+          "po_id": "PO-15934",
+          "supplier_id": "SUP-552",
+          "status": "confirmed",
+          "total_value": 87851.2,
+          "line_count": 7,
+          "expected_date": "2025-03-04",
+          "actual_date": "2025-02-27",
+          "is_late": false
+        },
+        {
+          "po_id": "PO-57673",
+          "supplier_id": "SUP-889",
+          "status": "cancelled",
+          "total_value": null,
+          "line_count": 7,
+          "expected_date": "2025-04-19",
+          "actual_date": null,
+          "is_late": false
+        },
+        {
+          "po_id": "PO-87561",
+          "supplier_id": "SUP-117",
+          "status": "cancelled",
+          "total_value": 198521.32,
+          "line_count": 8,
+          "expected_date": "2025-03-21",
+          "actual_date": "2025-02-25",
+          "is_late": false
+        }
+      ]
+    },
+    "customer_health": {
+      "entity": "customer_health",
+      "as_of": "2025-02-27T13:45:00Z",
+      "summary": {
+        "total_accounts": 15,
+        "healthy_count": 4,
+        "at_risk_count": 3,
+        "churning_count": 4,
+        "avg_health_score": 43.9,
+        "renewals_next_30d": 7,
+        "renewals_next_90d": 14,
+        "at_risk_arr": 3834087,
+        "expansion_pipeline": 291141.6,
+        "avg_csat": 3.9,
+        "avg_nps": 20.3
+      },
+      "by_tier": {
+        "enterprise": {
+          "count": 4,
+          "avg_score": 49.7,
+          "total_arr": 2106568
+        },
+        "growth": {
+          "count": 3,
+          "avg_score": 57.5,
+          "total_arr": 331334
+        },
+        "starter": {
+          "count": 8,
+          "avg_score": 52.5,
+          "total_arr": null
+        }
+      },
+      "accounts": [
+        {
+          "account_id": "ACC-6548",
+          "account_name": "Soylent",
+          "csm": "Lucas G",
+          "tier": "growth",
+          "region": "APAC",
+          "arr": 739210,
+          "health_score": 9.8,
+          "health_status": "churning",
+          "health_trend": "declining",
+          "days_since_login": 44,
+          "dau_7d_avg": 202,
+          "feature_adoption_pct": null,
+          "support_tickets_open": 11,
+          "p1_tickets_open": 2,
+          "nps": 98,
+          "csat_last": 4.4,
+          "renewal_date": "2025-09-11",
+          "renewal_risk": null,
+          "expansion_opportunity": 29305.88,
+          "last_qbr_date": "2025-01-10",
+          "onboarding_complete": false,
+          "contract_value": 308702,
+          "contract_end_date": "2026-02-09",
+          "notes": "Exec sponsor left company",
+          "red_flags": [
+            "no_login_14d"
+          ]
+        },
+        {
+          "account_id": "ACC-3763",
+          "account_name": "Pied Piper",
+          "csm": "Sofia M",
+          "tier": "starter",
+          "region": "North America",
+          "arr": 728795,
+          "health_score": 4.1,
+          "health_status": "churning",
+          "health_trend": "stable",
+          "days_since_login": 52,
+          "dau_7d_avg": 181,
+          "feature_adoption_pct": 12.9,
+          "support_tickets_open": 9,
+          "p1_tickets_open": 1,
+          "nps": -25,
+          "csat_last": 2.6,
+          "renewal_date": "2025-12-05",
+          "renewal_risk": "medium",
+          "expansion_opportunity": 94215.99,
+          "last_qbr_date": "2025-01-11",
+          "onboarding_complete": true,
+          "contract_value": 1068429,
+          "contract_end_date": "2025-09-18",
+          "notes": null,
+          "red_flags": null
+        },
+        {
+          "account_id": "ACC-2296",
+          "account_name": "Globex Corp",
+          "csm": "Fatima H",
+          "tier": "starter",
+          "region": "India Sub-continent",
+          "arr": 315231,
+          "health_score": 87.4,
+          "health_status": "healthy",
+          "health_trend": "improving",
+          "days_since_login": 39,
+          "dau_7d_avg": null,
+          "feature_adoption_pct": null,
+          "support_tickets_open": 6,
+          "p1_tickets_open": 2,
+          "nps": 7,
+          "csat_last": 3.4,
+          "renewal_date": "2025-08-25",
+          "renewal_risk": "low",
+          "expansion_opportunity": null,
+          "last_qbr_date": "2025-01-21",
+          "onboarding_complete": true,
+          "contract_value": 1130921,
+          "contract_end_date": "2026-07-27",
+          "notes": "Silent for 3 weeks",
+          "red_flags": null
+        },
+        {
+          "account_id": "ACC-6673",
+          "account_name": "Nakatomi",
+          "csm": "Hiroshi T",
+          "tier": "enterprise",
+          "region": "North America",
+          "arr": 552315,
+          "health_score": 47.8,
+          "health_status": "at_risk",
+          "health_trend": "stable",
+          "days_since_login": 13,
+          "dau_7d_avg": 445,
+          "feature_adoption_pct": 12.6,
+          "support_tickets_open": 4,
+          "p1_tickets_open": null,
+          "nps": 35,
+          "csat_last": 3.7,
+          "renewal_date": "2025-06-30",
+          "renewal_risk": "low",
+          "expansion_opportunity": 152222.67,
+          "last_qbr_date": "2024-10-20",
+          "onboarding_complete": true,
+          "contract_value": 798960,
+          "contract_end_date": "2026-10-02",
+          "notes": null,
+          "red_flags": [
+            "low_adoption"
+          ]
+        },
+        {
+          "account_id": "ACC-5722",
+          "account_name": "Initech",
+          "csm": "Hiroshi T",
+          "tier": "enterprise",
+          "region": "North America",
+          "arr": 313327,
+          "health_score": 31.6,
+          "health_status": "dormant",
+          "health_trend": "stable",
+          "days_since_login": 55,
+          "dau_7d_avg": 442,
+          "feature_adoption_pct": 26.5,
+          "support_tickets_open": 1,
+          "p1_tickets_open": 2,
+          "nps": -69,
+          "csat_last": 3.2,
+          "renewal_date": null,
+          "renewal_risk": "medium",
+          "expansion_opportunity": 15263.19,
+          "last_qbr_date": "2024-12-11",
+          "onboarding_complete": false,
+          "contract_value": 783511,
+          "contract_end_date": "2025-12-19",
+          "notes": "Exec sponsor left company",
+          "red_flags": null
+        },
+        {
+          "account_id": "ACC-1258",
+          "account_name": "Umbrella Ltd",
+          "csm": "Priya K",
+          "tier": "enterprise",
+          "region": "APAC",
+          "arr": 574244,
+          "health_score": 0.2,
+          "health_status": "churning",
+          "health_trend": "stable",
+          "days_since_login": 89,
+          "dau_7d_avg": 36,
+          "feature_adoption_pct": 28.3,
+          "support_tickets_open": 2,
+          "p1_tickets_open": 1,
+          "nps": 67,
+          "csat_last": null,
+          "renewal_date": "2025-05-06",
+          "renewal_risk": "critical",
+          "expansion_opportunity": 107484.02,
+          "last_qbr_date": "2024-10-09",
+          "onboarding_complete": true,
+          "contract_value": 934986,
+          "contract_end_date": "2025-02-19",
+          "notes": null,
+          "red_flags": null
+        },
+        {
+          "account_id": "ACC-4883",
+          "account_name": "Pied Piper",
+          "csm": "Ethan W",
+          "tier": "starter",
+          "region": "North America",
+          "arr": 164100,
+          "health_score": 35.2,
+          "health_status": "dormant",
+          "health_trend": "stable",
+          "days_since_login": 59,
+          "dau_7d_avg": 328,
+          "feature_adoption_pct": null,
+          "support_tickets_open": null,
+          "p1_tickets_open": 2,
+          "nps": 11,
+          "csat_last": 1.8,
+          "renewal_date": "2025-06-28",
+          "renewal_risk": "critical",
+          "expansion_opportunity": 89287.19,
+          "last_qbr_date": "2024-09-07",
+          "onboarding_complete": true,
+          "contract_value": 1121785,
+          "contract_end_date": null,
+          "notes": "Strong adoption across all teams",
+          "red_flags": [
+            "low_adoption",
+            "no_login_14d",
+            "unpaid_invoice"
+          ]
+        },
+        {
+          "account_id": "ACC-8908",
+          "account_name": "Nakatomi",
+          "csm": "Amara O",
+          "tier": "enterprise",
+          "region": "LATAM",
+          "arr": 129137,
+          "health_score": 11.6,
+          "health_status": "churning",
+          "health_trend": "stable",
+          "days_since_login": 29,
+          "dau_7d_avg": 460,
+          "feature_adoption_pct": 63.8,
+          "support_tickets_open": 0,
+          "p1_tickets_open": 1,
+          "nps": -81,
+          "csat_last": null,
+          "renewal_date": "2025-04-04",
+          "renewal_risk": "high",
+          "expansion_opportunity": 40002.16,
+          "last_qbr_date": "2024-09-23",
+          "onboarding_complete": true,
+          "contract_value": 88207,
+          "contract_end_date": "2026-01-05",
+          "notes": null,
+          "red_flags": null
+        },
+        {
+          "account_id": "ACC-3968",
+          "account_name": "Dunder Mifflin",
+          "csm": null,
+          "tier": "starter",
+          "region": "APAC",
+          "arr": 763346,
+          "health_score": null,
+          "health_status": "new",
+          "health_trend": "declining",
+          "days_since_login": 28,
+          "dau_7d_avg": 474,
+          "feature_adoption_pct": 15.8,
+          "support_tickets_open": 0,
+          "p1_tickets_open": 1,
+          "nps": -27,
+          "csat_last": 4.6,
+          "renewal_date": "2025-08-28",
+          "renewal_risk": "medium",
+          "expansion_opportunity": null,
+          "last_qbr_date": "2025-01-23",
+          "onboarding_complete": true,
+          "contract_value": 77293,
+          "contract_end_date": null,
+          "notes": "Strong adoption across all teams",
+          "red_flags": [
+            "unpaid_invoice",
+            "no_login_14d",
+            "low_adoption"
+          ]
+        },
+        {
+          "account_id": "ACC-1236",
+          "account_name": "Acme Sub",
+          "csm": "Ethan W",
+          "tier": "enterprise",
+          "region": "LATAM",
+          "arr": 386862,
+          "health_score": 56.3,
+          "health_status": "at_risk",
+          "health_trend": "declining",
+          "days_since_login": 74,
+          "dau_7d_avg": 341,
+          "feature_adoption_pct": 51.0,
+          "support_tickets_open": 0,
+          "p1_tickets_open": 1,
+          "nps": null,
+          "csat_last": 3.5,
+          "renewal_date": "2025-08-09",
+          "renewal_risk": "medium",
+          "expansion_opportunity": 10445.3,
+          "last_qbr_date": "2025-02-09",
+          "onboarding_complete": true,
+          "contract_value": 424633,
+          "contract_end_date": "2026-04-03",
+          "notes": "Expansion call scheduled",
+          "red_flags": null
+        },
+        {
+          "account_id": "ACC-6401",
+          "account_name": "Pied Piper",
+          "csm": "Sofia M",
+          "tier": "enterprise",
+          "region": "India Sub-continent",
+          "arr": 244476,
+          "health_score": 81.4,
+          "health_status": "healthy",
+          "health_trend": "improving",
+          "days_since_login": 84,
+          "dau_7d_avg": 378,
+          "feature_adoption_pct": 47.2,
+          "support_tickets_open": 5,
+          "p1_tickets_open": 0,
+          "nps": -35,
+          "csat_last": 1.9,
+          "renewal_date": "2025-08-19",
+          "renewal_risk": "medium",
+          "expansion_opportunity": 189132.96,
+          "last_qbr_date": null,
+          "onboarding_complete": true,
+          "contract_value": 256340,
+          "contract_end_date": "2025-03-06",
+          "notes": null,
+          "red_flags": [
+            "support_escalation"
+          ]
+        },
+        {
+          "account_id": "ACC-6626",
+          "account_name": "Pied Piper",
+          "csm": "Liam S",
+          "tier": "enterprise",
+          "region": "India Sub-continent",
+          "arr": 732571,
+          "health_score": 96.0,
+          "health_status": "healthy",
+          "health_trend": "improving",
+          "days_since_login": 4,
+          "dau_7d_avg": 492,
+          "feature_adoption_pct": 20.2,
+          "support_tickets_open": 1,
+          "p1_tickets_open": 0,
+          "nps": 63,
+          "csat_last": 4.7,
+          "renewal_date": "2025-01-30",
+          "renewal_risk": "low",
+          "expansion_opportunity": 154474.07,
+          "last_qbr_date": "2025-02-15",
+          "onboarding_complete": true,
+          "contract_value": 1034768,
+          "contract_end_date": "2025-07-29",
+          "notes": "Expansion call scheduled",
+          "red_flags": []
+        },
+        {
+          "account_id": "ACC-2568",
+          "account_name": "Umbrella Ltd",
+          "csm": "Amara O",
+          "tier": "enterprise",
+          "region": "APAC",
+          "arr": null,
+          "health_score": 74.0,
+          "health_status": "healthy",
+          "health_trend": "improving",
+          "days_since_login": 4,
+          "dau_7d_avg": 301,
+          "feature_adoption_pct": 45.2,
+          "support_tickets_open": 1,
+          "p1_tickets_open": 1,
+          "nps": -12,
+          "csat_last": 3.7,
+          "renewal_date": "2025-02-12",
+          "renewal_risk": "high",
+          "expansion_opportunity": 159836.26,
+          "last_qbr_date": "2024-11-08",
+          "onboarding_complete": true,
+          "contract_value": 1021683,
+          "contract_end_date": "2026-03-20",
+          "notes": "New champion identified",
+          "red_flags": null
+        },
+        {
+          "account_id": "ACC-8302",
+          "account_name": "Dunder Mifflin",
+          "csm": "Lucas G",
+          "tier": "enterprise",
+          "region": "India Sub-continent",
+          "arr": 735626,
+          "health_score": 66.0,
+          "health_status": "new",
+          "health_trend": "improving",
+          "days_since_login": 43,
+          "dau_7d_avg": 43,
+          "feature_adoption_pct": 13.6,
+          "support_tickets_open": 1,
+          "p1_tickets_open": 0,
+          "nps": null,
+          "csat_last": 3.5,
+          "renewal_date": null,
+          "renewal_risk": "high",
+          "expansion_opportunity": 118045.7,
+          "last_qbr_date": null,
+          "onboarding_complete": false,
+          "contract_value": 1009818,
+          "contract_end_date": "2026-10-19",
+          "notes": null,
+          "red_flags": [
+            "exec_churn",
+            "low_adoption",
+            "no_login_14d"
+          ]
+        },
+        {
+          "account_id": "ACC-5137",
+          "account_name": "Vandelay Ind",
+          "csm": "Sofia M",
+          "tier": "starter",
+          "region": "North America",
+          "arr": 723524,
+          "health_score": 56.9,
+          "health_status": "at_risk",
+          "health_trend": "stable",
+          "days_since_login": 15,
+          "dau_7d_avg": 2,
+          "feature_adoption_pct": null,
+          "support_tickets_open": 3,
+          "p1_tickets_open": 1,
+          "nps": -6,
+          "csat_last": null,
+          "renewal_date": "2025-04-13",
+          "renewal_risk": "low",
+          "expansion_opportunity": 76535.8,
+          "last_qbr_date": "2025-01-21",
+          "onboarding_complete": true,
+          "contract_value": 448933,
+          "contract_end_date": null,
+          "notes": "Budget freeze Q2",
+          "red_flags": null
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_id": "TKT-457680",
+          "account_id": "ACC-6626",
+          "subject": null,
+          "priority": "p1",
+          "status": "escalated",
+          "created_at": "2025-02-16T16:45:00Z",
+          "updated_at": "2025-02-25T15:45:00Z",
+          "sla_due_at": "2025-03-01T05:45:00Z",
+          "sla_breached": null,
+          "assignee": "bob@co",
+          "channel": "slack",
+          "csat": 4.2,
+          "resolution_hours": 102.0
+        },
+        {
+          "ticket_id": "TKT-376514",
+          "account_id": null,
+          "subject": "Access control bug",
+          "priority": "p2",
+          "status": "in_progress",
+          "created_at": "2025-02-17T00:45:00Z",
+          "updated_at": null,
+          "sla_due_at": "2025-02-27T02:45:00Z",
+          "sla_breached": false,
+          "assignee": null,
+          "channel": "slack",
+          "csat": 2.4,
+          "resolution_hours": 149.0
+        },
+        {
+          "ticket_id": "TKT-243538",
+          "account_id": "ACC-3763",
+          "subject": "Integration broken",
+          "priority": "p2",
+          "status": "pending",
+          "created_at": "2025-02-14T07:45:00Z",
+          "updated_at": null,
+          "sla_due_at": "2025-02-28T16:45:00Z",
+          "sla_breached": false,
+          "assignee": null,
+          "channel": "phone",
+          "csat": null,
+          "resolution_hours": null
+        },
+        {
+          "ticket_id": "TKT-389269",
+          "account_id": "ACC-6401",
+          "subject": "Integration broken",
+          "priority": "p3",
+          "status": "open",
+          "created_at": "2025-02-17T19:45:00Z",
+          "updated_at": "2025-02-26T05:45:00Z",
+          "sla_due_at": null,
+          "sla_breached": true,
+          "assignee": "bob@co",
+          "channel": "chat",
+          "csat": 1.1,
+          "resolution_hours": 51.7
+        },
+        {
+          "ticket_id": "TKT-416854",
+          "account_id": null,
+          "subject": "Data not syncing",
+          "priority": "p2",
+          "status": "in_progress",
+          "created_at": "2025-02-26T00:45:00Z",
+          "updated_at": "2025-02-26T12:45:00Z",
+          "sla_due_at": "2025-02-27T09:45:00Z",
+          "sla_breached": true,
+          "assignee": "csm_team@co",
+          "channel": "email",
+          "csat": 2.0,
+          "resolution_hours": 74.2
+        }
+      ]
+    },
+    "finance_summary": {
+      "entity": "finance_summary",
+      "as_of": "2025-02-27T13:45:00Z",
+      "period": {
+        "month": "February",
+        "year": 2025,
+        "quarter": "Q1",
+        "mtd_days_elapsed": 27,
+        "working_days_remaining": 0
+      },
+      "income_statement": {
+        "revenue": 1200021.15,
+        "revenue_target": 1416024.96,
+        "revenue_attainment_pct": 88.71,
+        "cogs": 444007.83,
+        "gross_profit": 756013.32,
+        "gross_margin_pct": 63.0,
+        "operating_expenses": {
+          "sales_marketing": 504008.88,
+          "rd": 192003.38,
+          "g_and_a": 216003.81,
+          "total_opex": 1068018.82
+        },
+        "ebitda": -312005.5,
+        "ebitda_margin_pct": null,
+        "net_income": -333845.88,
+        "currency": "USD"
+      },
+      "cash_flow": {
+        "cash_on_hand": 7765174.08,
+        "runway_months": null,
+        "monthly_burn": 1316131.2,
+        "daily_burn": 43871.04,
+        "collections_mtd": 1080019.03,
+        "ar_balance": 1260022.21,
+        "ar_overdue_pct": 7.26,
+        "ar_overdue_90d_pct": 6.5,
+        "ap_balance": 396006.98
+      },
+      "budget_vs_actuals": {
+        "engineering": {
+          "budget": 165823,
+          "actual": 296829,
+          "variance_pct": -8.76,
+          "forecast": 168995
+        },
+        "sales": {
+          "budget": 449171,
+          "actual": 288498,
+          "variance_pct": 17.75,
+          "forecast": 56980
+        },
+        "marketing": {
+          "budget": 269921,
+          "actual": 70459,
+          "variance_pct": -16.35,
+          "forecast": 113155
+        },
+        "cust_success": {
+          "budget": 374640,
+          "actual": 112188,
+          "variance_pct": 23.2,
+          "forecast": 215348
+        },
+        "g_and_a": {
+          "budget": null,
+          "actual": null,
+          "variance_pct": -19.95,
+          "forecast": 354803
+        },
+        "rd": {
+          "budget": 182195,
+          "actual": 407149,
+          "variance_pct": 6.62,
+          "forecast": 215416
+        }
+      },
+      "metrics": {
+        "ltv": null,
+        "cac": 8167.58,
+        "ltv_cac_ratio": 5.8,
+        "payback_months": 35.2,
+        "rule_of_40": null,
+        "magic_number": 0.98,
+        "cac_payback_months": 21.1
+      },
+      "invoices_snapshot": {
+        "issued_mtd": null,
+        "paid_mtd": 62,
+        "overdue": 0,
+        "total_overdue_value": 143775.31,
+        "avg_days_to_pay": 9.2
+      },
+      "headcount_cost": {
+        "total_employees": 294,
+        "total_payroll_monthly": 710710.85,
+        "new_hires_mtd": 8,
+        "attrition_mtd": 4,
+        "open_reqs": 14
+      }
+    },
+    "operations_status": {
+      "entity": "operations_status",
+      "as_of": "2025-02-27T13:45:00Z",
+      "fulfilment": {
+        "orders_received_today": 562,
+        "orders_shipped_today": 452,
+        "orders_pending": 140,
+        "orders_on_hold": 10,
+        "orders_cancelled_today": 16,
+        "on_time_ship_pct": 94.3,
+        "same_day_fulfilment_pct": 91.7,
+        "avg_pick_pack_min": 23.8,
+        "backorders_count": 68,
+        "error_rate_pct": 1.17,
+        "returns_today": 12,
+        "return_rate_pct": 3.4
+      },
+      "logistics": {
+        "in_transit_shipments": 345,
+        "delivered_today": 376,
+        "delivery_exceptions": 34,
+        "avg_transit_days": 3.5,
+        "on_time_delivery_pct": 91.2,
+        "carrier_performance": {
+          "FedEx": {
+            "shipments": 148,
+            "on_time_pct": null,
+            "exception_count": 5,
+            "avg_transit_days": null
+          },
+          "UPS": {
+            "shipments": 182,
+            "on_time_pct": 93.6,
+            "exception_count": 5,
+            "avg_transit_days": 9.9
+          },
+          "DHL": {
+            "shipments": 47,
+            "on_time_pct": 85.3,
+            "exception_count": 12,
+            "avg_transit_days": 7.3
+          },
+          "BlueDart": {
+            "shipments": 48,
+            "on_time_pct": 90.2,
+            "exception_count": 8,
+            "avg_transit_days": 4.7
+          },
+          "DTDC": {
+            "shipments": 283,
+            "on_time_pct": 90.0,
+            "exception_count": 1,
+            "avg_transit_days": null
+          }
+        },
+        "last_mile_issues": 1,
+        "lost_in_transit": 5
+      },
+      "sla_compliance": {
+        "overall_pct": 91.8,
+        "p1_sla_pct": 98.5,
+        "p2_sla_pct": 92.9,
+        "p3_sla_pct": 91.0,
+        "breaches_today": 7,
+        "at_risk_tickets": 12
+      },
+      "system_health": {
+        "api_uptime_pct": 99.1,
+        "db_replication_lag_ms": 487,
+        "queue_depth": 3794,
+        "queue_oldest_msg_age_s": null,
+        "cache_hit_rate_pct": 78.5,
+        "p95_api_latency_ms": 795,
+        "p99_api_latency_ms": 1154,
+        "error_rate_5xx_pct": 0.819,
+        "active_incidents": 1,
+        "degraded_services": null
+      },
+      "workforce": {
+        "agents_scheduled": 133,
+        "agents_online": 114,
+        "avg_handle_time_min": 13.1,
+        "queue_wait_min": null,
+        "utilization_pct": 56.1,
+        "absenteeism_pct": null
+      },
+      "recent_incidents": [
+        {
+          "incident_id": "INC-79988",
+          "title": "Search index out of sync",
+          "severity": "P3",
+          "status": "investigating",
+          "started_at": "2025-02-27T05:45:00Z",
+          "resolved_at": "2025-02-26T21:45:00Z",
+          "impact": "Reporting only",
+          "affected_services": null,
+          "mttr_min": 112
+        }
+      ]
+    },
+    "marketing_campaigns": {
+      "entity": "marketing_campaigns",
+      "as_of": "2025-02-27T13:45:00Z",
+      "summary": {
+        "active_campaigns": 2,
+        "total_campaigns": 4,
+        "total_spend_mtd": 32351.87,
+        "total_spend_budget": 33963.46,
+        "total_leads_mtd": 3324,
+        "total_mqls_mtd": 1297,
+        "total_sqls_mtd": 559,
+        "pipeline_influenced_total": 3412606,
+        "blended_cpl": 89.7,
+        "blended_cac": 3926.98,
+        "blended_roi_pct": 98.7
+      },
+      "by_channel": {
+        "email": {
+          "spend": null,
+          "leads": 212,
+          "cpl": 201.92
+        },
+        "google": {
+          "spend": 5388,
+          "leads": 37,
+          "cpl": null
+        },
+        "linkedin": {
+          "spend": 8489,
+          "leads": 13,
+          "cpl": 326.11
+        },
+        "facebook": {
+          "spend": 15789,
+          "leads": 482,
+          "cpl": 25.52
+        },
+        "webinar": {
+          "spend": null,
+          "leads": 387,
+          "cpl": 167.79
+        },
+        "referral": {
+          "spend": null,
+          "leads": 186,
+          "cpl": 388.55
+        }
+      },
+      "funnel": {
+        "visitors": 45962,
+        "leads": 4211,
+        "mqls": 237,
+        "sqls": 105,
+        "opportunities": 97,
+        "customers": 7,
+        "visitor_to_lead_pct": 4.41,
+        "lead_to_mql_pct": 27.0,
+        "mql_to_sql_pct": null,
+        "sql_to_customer_pct": 37.3
+      },
+      "campaigns": [
+        {
+          "campaign_id": "CMP-2416",
+          "name": "Product Hunt Launch",
+          "type": "partner",
+          "status": "draft",
+          "channel": "facebook",
+          "owner": "Ethan W",
+          "start_date": "2025-01-27",
+          "end_date": null,
+          "budget": 5862.11,
+          "spend_to_date": 6371.86,
+          "budget_utilization_pct": 57.7,
+          "impressions": 428051,
+          "clicks": 12842,
+          "ctr_pct": 3.0,
+          "leads_generated": 1156,
+          "mqls": 416,
+          "sqls": 146,
+          "opportunities_created": 110,
+          "pipeline_influenced": null,
+          "revenue_attributed": 142627,
+          "cpl": 5.51,
+          "cac_contribution": 2773.92,
+          "roi_pct": 140.7,
+          "conversion_rates": {
+            "lead_to_mql": 23.2,
+            "mql_to_sql": null,
+            "sql_to_opp": 51.1,
+            "opp_to_close": 30.7
+          },
+          "top_performing_asset": null,
+          "ab_test": {
+            "variant_a_ctr": 1.59,
+            "variant_b_ctr": 2.39,
+            "winner": "B",
+            "confidence_pct": 67.5
+          },
+          "utm": null
+        },
+        {
+          "campaign_id": "CMP-8372",
+          "name": "Spring Email Blast",
+          "type": "paid_search",
+          "status": "draft",
+          "channel": "linkedin",
+          "owner": "Priya K",
+          "start_date": "2025-01-12",
+          "end_date": "2025-05-16",
+          "budget": 6153.74,
+          "spend_to_date": 5171.21,
+          "budget_utilization_pct": null,
+          "impressions": 160454,
+          "clicks": 8023,
+          "ctr_pct": 5.0,
+          "leads_generated": 802,
+          "mqls": 337,
+          "sqls": 121,
+          "opportunities_created": 13,
+          "pipeline_influenced": 25991,
+          "revenue_attributed": 181330,
+          "cpl": 6.45,
+          "cac_contribution": 315.88,
+          "roi_pct": 184.9,
+          "conversion_rates": {
+            "lead_to_mql": 20.9,
+            "mql_to_sql": 45.8,
+            "sql_to_opp": 38.5,
+            "opp_to_close": 32.4
+          },
+          "top_performing_asset": "landing_page_v2",
+          "ab_test": {
+            "variant_a_ctr": 7.49,
+            "variant_b_ctr": 7.29,
+            "winner": "B",
+            "confidence_pct": null
+          },
+          "utm": {
+            "source": "direct",
+            "medium": "cpc",
+            "content": null
+          }
+        },
+        {
+          "campaign_id": "CMP-1837",
+          "name": "Retargeting Wave 4",
+          "type": "retargeting",
+          "status": "active",
+          "channel": "linkedin",
+          "owner": "Fatima H",
+          "start_date": "2024-12-29",
+          "end_date": "2025-03-06",
+          "budget": 10224.07,
+          "spend_to_date": 7687.27,
+          "budget_utilization_pct": 23.3,
+          "impressions": 264343,
+          "clicks": 7930,
+          "ctr_pct": 3.0,
+          "leads_generated": 1031,
+          "mqls": 474,
+          "sqls": 265,
+          "opportunities_created": 133,
+          "pipeline_influenced": null,
+          "revenue_attributed": 85692,
+          "cpl": 7.46,
+          "cac_contribution": 2047.32,
+          "roi_pct": 314.7,
+          "conversion_rates": {
+            "lead_to_mql": 22.5,
+            "mql_to_sql": 34.6,
+            "sql_to_opp": 22.8,
+            "opp_to_close": 40.0
+          },
+          "top_performing_asset": "webinar_recording",
+          "ab_test": {
+            "variant_a_ctr": 7.45,
+            "variant_b_ctr": 2.33,
+            "winner": null,
+            "confidence_pct": 72.9
+          },
+          "utm": {
+            "source": "google",
+            "medium": "email",
+            "content": "text_ad"
+          }
+        },
+        {
+          "campaign_id": "CMP-8125",
+          "name": "Partner Webinar Series",
+          "type": "email",
+          "status": "active",
+          "channel": "webinar",
+          "owner": "Sofia M",
+          "start_date": "2025-01-25",
+          "end_date": null,
+          "budget": 9208.11,
+          "spend_to_date": 6179.94,
+          "budget_utilization_pct": 51.8,
+          "impressions": 279482,
+          "clicks": 5590,
+          "ctr_pct": 2.0,
+          "leads_generated": 335,
+          "mqls": 70,
+          "sqls": 27,
+          "opportunities_created": null,
+          "pipeline_influenced": 296393,
+          "revenue_attributed": 71665,
+          "cpl": 18.45,
+          "cac_contribution": 5469.76,
+          "roi_pct": 32.2,
+          "conversion_rates": {
+            "lead_to_mql": 18.0,
+            "mql_to_sql": 34.6,
+            "sql_to_opp": 18.0,
+            "opp_to_close": 13.7
+          },
+          "top_performing_asset": "landing_page_v2",
+          "ab_test": {
+            "variant_a_ctr": 7.7,
+            "variant_b_ctr": 5.62,
+            "winner": "inconclusive",
+            "confidence_pct": 89.4
+          },
+          "utm": {
+            "source": "direct",
+            "medium": "email",
+            "content": "sponsored_post"
+          }
+        }
+      ],
+      "top_content": [
+        {
+          "asset_id": "ASSET-9682",
+          "title": "Customer Case Study: Globex",
+          "type": "tool",
+          "views": 18754,
+          "downloads": 986,
+          "leads_attributed": 32,
+          "avg_time_on_page_s": 520
+        },
+        {
+          "asset_id": "ASSET-6996",
+          "title": "Competitive Battle Card",
+          "type": "webinar",
+          "views": 15837,
+          "downloads": 1344,
+          "leads_attributed": 176,
+          "avg_time_on_page_s": 110
+        },
+        {
+          "asset_id": "ASSET-2273",
+          "title": "Pricing Guide v4",
+          "type": "video",
+          "views": 1214,
+          "downloads": 840,
+          "leads_attributed": 20,
+          "avg_time_on_page_s": 187
+        },
+        {
+          "asset_id": "ASSET-2128",
+          "title": "Webinar: AI in Operations",
+          "type": "guide",
+          "views": 2553,
+          "downloads": 812,
+          "leads_attributed": 191,
+          "avg_time_on_page_s": 468
+        },
+        {
+          "asset_id": "ASSET-7522",
+          "title": "Customer Case Study: Globex",
+          "type": "guide",
+          "views": 15238,
+          "downloads": 1695,
+          "leads_attributed": null,
+          "avg_time_on_page_s": null
+        }
+      ]
+    },
+    "user_activity": {
+      "entity": "user_activity",
+      "as_of": "2025-02-27T13:45:00Z",
+      "realtime": {
+        "active_users_now": 1966,
+        "active_sessions_now": 107,
+        "requests_per_min": 3255,
+        "avg_response_ms": 888,
+        "p95_response_ms": 4047,
+        "error_rate_pct": 1.982,
+        "websocket_connections": 399
+      },
+      "today": {
+        "dau": 17109,
+        "new_users": null,
+        "returning_users": 523,
+        "sessions": 43271,
+        "avg_session_duration_min": 9.7,
+        "median_session_duration_min": 1.7,
+        "pages_per_session": 7.7,
+        "bounce_rate_pct": 47.3,
+        "new_user_activation_pct": 47.7
+      },
+      "by_platform": {
+        "web": {
+          "sessions": 712,
+          "dau": 282,
+          "crash_rate_pct": 1.791,
+          "avg_load_ms": 4918
+        },
+        "ios": {
+          "sessions": 113,
+          "dau": 151,
+          "crash_rate_pct": null,
+          "avg_load_ms": 264
+        },
+        "android": {
+          "sessions": 470,
+          "dau": 321,
+          "crash_rate_pct": 1.431,
+          "avg_load_ms": 4523
+        },
+        "api": {
+          "sessions": 453,
+          "dau": 531,
+          "crash_rate_pct": 0.103,
+          "avg_load_ms": 1242
+        },
+        "desktop_app": {
+          "sessions": 565,
+          "dau": 235,
+          "crash_rate_pct": 0.195,
+          "avg_load_ms": 943
+        }
+      },
+      "feature_usage_today": {
+        "dashboard": {
+          "unique_users": 1361,
+          "events": 1048,
+          "adoption_pct": 78.0,
+          "avg_time_spent_s": 361,
+          "error_count": 47
+        },
+        "reports": {
+          "unique_users": 1483,
+          "events": 8012,
+          "adoption_pct": 98.1,
+          "avg_time_spent_s": 159,
+          "error_count": 18
+        },
+        "pipeline": {
+          "unique_users": 174,
+          "events": 654,
+          "adoption_pct": 56.6,
+          "avg_time_spent_s": 566,
+          "error_count": 6
+        },
+        "inventory": {
+          "unique_users": 333,
+          "events": 6164,
+          "adoption_pct": 17.8,
+          "avg_time_spent_s": 405,
+          "error_count": 43
+        },
+        "integrations": {
+          "unique_users": 247,
+          "events": null,
+          "adoption_pct": 55.9,
+          "avg_time_spent_s": 329,
+          "error_count": 23
+        },
+        "api": {
+          "unique_users": 219,
+          "events": 4422,
+          "adoption_pct": 97.4,
+          "avg_time_spent_s": 189,
+          "error_count": 0
+        },
+        "settings": {
+          "unique_users": 569,
+          "events": 4377,
+          "adoption_pct": 43.2,
+          "avg_time_spent_s": 198,
+          "error_count": 10
+        },
+        "notifications": {
+          "unique_users": 1234,
+          "events": 3027,
+          "adoption_pct": null,
+          "avg_time_spent_s": 599,
+          "error_count": 38
+        },
+        "search": {
+          "unique_users": 1112,
+          "events": null,
+          "adoption_pct": 93.3,
+          "avg_time_spent_s": 517,
+          "error_count": 20
+        },
+        "bulk_export": {
+          "unique_users": 489,
+          "events": 7739,
+          "adoption_pct": 38.6,
+          "avg_time_spent_s": 325,
+          "error_count": 45
+        }
+      },
+      "top_pages": [
+        {
+          "path": "/pipeline",
+          "views": 2175,
+          "unique_users": 223,
+          "avg_time_s": 92,
+          "exit_rate_pct": 20.5
+        },
+        {
+          "path": "/inventory",
+          "views": 2870,
+          "unique_users": 932,
+          "avg_time_s": 200,
+          "exit_rate_pct": 40.0
+        },
+        {
+          "path": "/dashboard",
+          "views": 4699,
+          "unique_users": 811,
+          "avg_time_s": 27,
+          "exit_rate_pct": 29.9
+        },
+        {
+          "path": "/api-docs",
+          "views": 87,
+          "unique_users": 490,
+          "avg_time_s": 172,
+          "exit_rate_pct": 39.8
+        },
+        {
+          "path": "/reports/revenue",
+          "views": 1341,
+          "unique_users": 1099,
+          "avg_time_s": 201,
+          "exit_rate_pct": 59.3
+        },
+        {
+          "path": "/dashboard",
+          "views": 2366,
+          "unique_users": 454,
+          "avg_time_s": 84,
+          "exit_rate_pct": null
+        },
+        {
+          "path": "/api-docs",
+          "views": 107,
+          "unique_users": 711,
+          "avg_time_s": 188,
+          "exit_rate_pct": 29.1
+        },
+        {
+          "path": "/onboarding",
+          "views": 1951,
+          "unique_users": 1914,
+          "avg_time_s": 71,
+          "exit_rate_pct": 27.6
+        },
+        {
+          "path": "/inventory",
+          "views": 3372,
+          "unique_users": 570,
+          "avg_time_s": 150,
+          "exit_rate_pct": null
+        }
+      ],
+      "errors": {
+        "total_today": 271,
+        "unique_error_types": 2,
+        "top_errors": [
+          {
+            "error_code": "ERR_AUTH_EXPIRED",
+            "count": 109,
+            "first_seen": "2025-02-26T16:45:00Z",
+            "last_seen": "2025-02-27T11:57:00Z",
+            "affected_users": 33,
+            "is_new": false
+          },
+          {
+            "error_code": "ERR_AUTH_EXPIRED",
+            "count": 55,
+            "first_seen": "2025-02-26T17:45:00Z",
+            "last_seen": "2025-02-27T12:56:00Z",
+            "affected_users": 82,
+            "is_new": false
+          },
+          {
+            "error_code": "ERR_RATE_LIMIT",
+            "count": 96,
+            "first_seen": "2025-02-26T14:45:00Z",
+            "last_seen": "2025-02-27T11:58:00Z",
+            "affected_users": 47,
+            "is_new": false
+          }
+        ]
+      },
+      "events_stream_sample": [
+        {
+          "event_id": "EVT-1855305",
+          "event_type": "login",
+          "user_id": "USR-9377",
+          "session_id": "SES-411053",
+          "occurred_at": "2025-02-27T13:41:39Z",
+          "properties": {
+            "page": "/dashboard",
+            "duration_ms": null,
+            "success": true
+          }
+        },
+        {
+          "event_id": "EVT-8271796",
+          "event_type": "page_view",
+          "user_id": "USR-7982",
+          "session_id": "SES-737457",
+          "occurred_at": "2025-02-27T13:42:34Z",
+          "properties": {
+            "page": "/reports",
+            "duration_ms": 1824,
+            "success": true
+          }
+        },
+        {
+          "event_id": "EVT-1738626",
+          "event_type": "login",
+          "user_id": "USR-8526",
+          "session_id": "SES-202585",
+          "occurred_at": "2025-02-27T13:43:57Z",
+          "properties": null
+        },
+        {
+          "event_id": "EVT-3279603",
+          "event_type": "login",
+          "user_id": null,
+          "session_id": "SES-831151",
+          "occurred_at": "2025-02-27T13:41:14Z",
+          "properties": {
+            "page": "/reports",
+            "duration_ms": 1809,
+            "success": true
+          }
+        },
+        {
+          "event_id": "EVT-6869667",
+          "event_type": "upgrade_intent",
+          "user_id": "USR-9517",
+          "session_id": "SES-701356",
+          "occurred_at": "2025-02-27T13:40:28Z",
+          "properties": {
+            "page": "/pipeline",
+            "duration_ms": 2052,
+            "success": true
+          }
+        },
+        {
+          "event_id": "EVT-7491719",
+          "event_type": "form_submit",
+          "user_id": "USR-9883",
+          "session_id": "SES-324854",
+          "occurred_at": "2025-02-27T13:40:48Z",
+          "properties": {
+            "page": "/settings",
+            "duration_ms": 2480,
+            "success": true
+          }
+        },
+        {
+          "event_id": "EVT-3029686",
+          "event_type": "login",
+          "user_id": "USR-8990",
+          "session_id": "SES-432820",
+          "occurred_at": "2025-02-27T13:42:17Z",
+          "properties": null
+        },
+        {
+          "event_id": "EVT-2969193",
+          "event_type": "export",
+          "user_id": "USR-1965",
+          "session_id": "SES-745000",
+          "occurred_at": "2025-02-27T13:40:50Z",
+          "properties": {
+            "page": "/settings",
+            "duration_ms": null,
+            "success": true
+          }
+        },
+        {
+          "event_id": "EVT-2665058",
+          "event_type": "filter_applied",
+          "user_id": "USR-5179",
+          "session_id": "SES-173843",
+          "occurred_at": "2025-02-27T13:42:16Z",
+          "properties": {
+            "page": "/reports",
+            "duration_ms": 2454,
+            "success": true
+          }
+        }
+      ]
+    },
+    "alerts_feed": {
+      "entity": "alerts_feed",
+      "as_of": "2025-02-27T13:45:00Z",
+      "summary": {
+        "total_active": 1,
+        "critical_active": 0,
+        "warning_active": 0,
+        "unacknowledged": 0,
+        "snoozed": 0,
+        "resolved_last_24h": 8,
+        "avg_ttack_min": 83.3,
+        "avg_ttresolve_min": 273.2
+      },
+      "by_type": {
+        "threshold_breach": {
+          "count": 1,
+          "critical": 0
+        },
+        "anomaly": {
+          "count": 3,
+          "critical": 1
+        },
+        "sla_miss": {
+          "count": 4,
+          "critical": 0
+        },
+        "low_inventory": {
+          "count": 1,
+          "critical": 0
+        },
+        "fraud_signal": {
+          "count": 2,
+          "critical": 0
+        },
+        "system_error": {
+          "count": 2,
+          "critical": 0
+        },
+        "budget_overrun": {
+          "count": 1,
+          "critical": 0
+        },
+        "pipeline_stall": {
+          "count": 1,
+          "critical": 1
+        }
+      },
+      "alerts": [
+        {
+          "alert_id": "ALT-441720",
+          "alert_type": "budget_overrun",
+          "severity": "warning",
+          "title": "SLA breach detected",
+          "description": "Marketing spend is 18% over monthly budget with 8 days remaining.",
+          "entity_type": "user",
+          "entity_id": null,
+          "triggered_at": "2025-02-27T10:11:00Z",
+          "acknowledged_at": "2025-02-27T12:24:00Z",
+          "acknowledged_by": "Liam S",
+          "resolved_at": "2025-02-27T13:29:00Z",
+          "is_active": false,
+          "is_snoozed": false,
+          "snooze_until": "2025-02-27T23:45:00Z",
+          "assigned_to": "Priya K",
+          "action_taken": null,
+          "tags": null,
+          "source_rule": null,
+          "occurrences_24h": 16,
+          "linked_alerts": null
+        },
+        {
+          "alert_id": "ALT-345342",
+          "alert_type": "budget_overrun",
+          "severity": "warning",
+          "title": "MRR growth below target",
+          "description": "SKU-B2034 has 0 units in stock with 45 pending orders.",
+          "entity_type": "deal",
+          "entity_id": "ACC-40664",
+          "triggered_at": "2025-02-27T11:30:00Z",
+          "acknowledged_at": "2025-02-27T11:49:00Z",
+          "acknowledged_by": "Lucas G",
+          "resolved_at": "2025-02-27T13:24:00Z",
+          "is_active": false,
+          "is_snoozed": false,
+          "snooze_until": null,
+          "assigned_to": "Ethan W",
+          "action_taken": "PO raised",
+          "tags": [
+            "revenue",
+            "compliance"
+          ],
+          "source_rule": "RULE-781",
+          "occurrences_24h": 13,
+          "linked_alerts": []
+        },
+        {
+          "alert_id": "ALT-401140",
+          "alert_type": "anomaly",
+          "severity": "info",
+          "title": "Fraud signal on new account",
+          "description": null,
+          "entity_type": "invoice",
+          "entity_id": null,
+          "triggered_at": "2025-02-27T12:18:00Z",
+          "acknowledged_at": "2025-02-27T13:21:00Z",
+          "acknowledged_by": "Sofia M",
+          "resolved_at": "2025-02-27T13:32:00Z",
+          "is_active": true,
+          "is_snoozed": false,
+          "snooze_until": "2025-02-27T23:45:00Z",
+          "assigned_to": "Hiroshi T",
+          "action_taken": "PO raised",
+          "tags": [
+            "revenue",
+            "ops",
+            "compliance"
+          ],
+          "source_rule": "RULE-774",
+          "occurrences_24h": 13,
+          "linked_alerts": [
+            "ALT-822637"
+          ]
+        }
+      ],
+      "noise_reduction": {
+        "alerts_suppressed_24h": 16,
+        "dedup_ratio_pct": 43.6,
+        "false_positive_rate_pct": 17.0
+      }
+    }
+  }
+}

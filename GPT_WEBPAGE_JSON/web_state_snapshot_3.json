@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "snapshot_id": "cacb2e50-94c3-415e-a7bc-bc853b4ded47",
+    "generated_at": "2026-02-27T09:10:00",
+    "environment": "prod",
+    "schema_version": "1.0"
+  },
+  "webpage": {
+    "page_id": "enterprise_dashboard",
+    "user_session": {
+      "user_id": "user_1",
+      "role": "admin",
+      "region": "EU"
+    },
+    "tabs": {
+      "sales": {
+        "entity": "sales",
+        "sections": {
+          "pipeline": [
+            {
+              "deal_id": "DEAL-1727",
+              "stage": "prospect",
+              "amount": 40110.72,
+              "probability": 0.83,
+              "expected_close_date": "2026-03-12"
+            },
+            {
+              "deal_id": "DEAL-1855",
+              "stage": "prospect",
+              "amount": null,
+              "probability": 0.4,
+              "expected_close_date": "2026-03-27"
+            },
+            {
+              "deal_id": "DEAL-1371",
+              "stage": "lost",
+              "amount": 275700.21,
+              "probability": 0.73,
+              "expected_close_date": null
+            },
+            {
+              "deal_id": "DEAL-1290",
+              "stage": "proposal",
+              "amount": null,
+              "probability": 0.75,
+              "expected_close_date": "2026-03-06"
+            },
+            {
+              "deal_id": "DEAL-1579",
+              "stage": "proposal",
+              "amount": 213997.73,
+              "probability": 0.72,
+              "expected_close_date": null
+            }
+          ],
+          "regional_summary": {
+            "IN": 466032.41,
+            "US": 148865.17,
+            "EU": null
+          }
+        }
+      },
+      "finance": {
+        "entity": "finance",
+        "sections": {
+          "revenue": {
+            "mtm": 150114.84,
+            "ytd": 457351.85,
+            "currency": "USD"
+          },
+          "expenses": [
+            {
+              "category": "infra",
+              "amount": 195663.68,
+              "approved": true
+            },
+            {
+              "category": "infra",
+              "amount": 164333.18,
+              "approved": true
+            },
+            {
+              "category": "infra",
+              "amount": 499313.31,
+              "approved": false
+            },
+            {
+              "category": "marketing",
+              "amount": 371758.47,
+              "approved": false
+            },
+            {
+              "category": "salary",
+              "amount": 143809.92,
+              "approved": false
+            },
+            {
+              "category": "misc",
+              "amount": 36214.93,
+              "approved": true
+            }
+          ]
+        }
+      },
+      "operations": {
+        "entity": "operations",
+        "sections": {
+          "servers": [
+            {
+              "server_id": "SRV-4",
+              "cpu_usage": 50.54,
+              "memory_usage": 47.33,
+              "status": "warning"
+            },
+            {
+              "server_id": "SRV-12",
+              "cpu_usage": 93.96,
+              "memory_usage": 50.41,
+              "status": "healthy"
+            },
+            {
+              "server_id": "SRV-4",
+              "cpu_usage": 63.11,
+              "memory_usage": 69.63,
+              "status": "healthy"
+            }
+          ],
+          "incidents": [
+            {
+              "incident_id": "f62a9a45-8ab0-48d4-8322-9c7980124053",
+              "severity": "medium",
+              "resolved": true,
+              "resolution_time_minutes": null
+            }
+          ]
+        }
+      },
+      "customer": {
+        "entity": "customer",
+        "sections": {
+          "active_users": 2762,
+          "new_signups": 128,
+          "tickets": [
+            {
+              "ticket_id": "TCK-12155",
+              "priority": "P2",
+              "status": "closed",
+              "satisfaction_score": null
+            },
+            {
+              "ticket_id": "TCK-13067",
+              "priority": "P3",
+              "status": "in_progress",
+              "satisfaction_score": 3.9
+            },
+            {
+              "ticket_id": "TCK-14641",
+              "priority": "P1",
+              "status": "in_progress",
+              "satisfaction_score": 3.5
+            }
+          ]
+        }
+      },
+      "analytics": {
+        "entity": "analytics",
+        "sections": {
+          "kpis": {
+            "conversion_rate": 0.2109,
+            "bounce_rate": 0.7107,
+            "avg_session_time_sec": 571
+          },
+          "models": [
+            {
+              "model_id": "ML-136",
+              "accuracy": 0.8641,
+              "drift_score": 0.939,
+              "status": "stable"
+            },
+            {
+              "model_id": "ML-151",
+              "accuracy": 0.9103,
+              "drift_score": 0.028,
+              "status": "monitor"
+            },
+            {
+              "model_id": "ML-128",
+              "accuracy": 0.715,
+              "drift_score": 0.984,
+              "status": "stable"
+            },
+            {
+              "model_id": "ML-188",
+              "accuracy": 0.6421,
+              "drift_score": 0.76,
+              "status": "monitor"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

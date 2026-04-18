@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-02-27T05:12:58Z",
+  "total_snapshots": 15,
+  "date": "2025-02-27",
+  "time_range": "2025-02-27T07:00:00Z \u2192 2025-02-27T16:58:00Z",
+  "tabs_per_snapshot": 10,
+  "entities": [
+    "page_meta",
+    "overview_kpis",
+    "sales_pipeline",
+    "inventory",
+    "customer_health",
+    "finance_summary",
+    "operations_status",
+    "marketing_campaigns",
+    "user_activity",
+    "alerts_feed"
+  ],
+  "files": [
+    {
+      "snapshot_index": 1,
+      "filename": "snapshot_01_0700.json",
+      "snapshot_at": "2025-02-27T07:00:00Z",
+      "size_kb": 75.9
+    },
+    {
+      "snapshot_index": 2,
+      "filename": "snapshot_02_0728.json",
+      "snapshot_at": "2025-02-27T07:28:00Z",
+      "size_kb": 90.3
+    },
+    {
+      "snapshot_index": 3,
+      "filename": "snapshot_03_0805.json",
+      "snapshot_at": "2025-02-27T08:05:00Z",
+      "size_kb": 79.3
+    },
+    {
+      "snapshot_index": 4,
+      "filename": "snapshot_04_0835.json",
+      "snapshot_at": "2025-02-27T08:35:00Z",
+      "size_kb": 75.9
+    },
+    {
+      "snapshot_index": 5,
+      "filename": "snapshot_05_0912.json",
+      "snapshot_at": "2025-02-27T09:12:00Z",
+      "size_kb": 82.5
+    },
+    {
+      "snapshot_index": 6,
+      "filename": "snapshot_06_0958.json",
+      "snapshot_at": "2025-02-27T09:58:00Z",
+      "size_kb": 99.7
+    },
+    {
+      "snapshot_index": 7,
+      "filename": "snapshot_07_1035.json",
+      "snapshot_at": "2025-02-27T10:35:00Z",
+      "size_kb": 80.8
+    },
+    {
+      "snapshot_index": 8,
+      "filename": "snapshot_08_1108.json",
+      "snapshot_at": "2025-02-27T11:08:00Z",
+      "size_kb": 94.3
+    },
+    {
+      "snapshot_index": 9,
+      "filename": "snapshot_09_1202.json",
+      "snapshot_at": "2025-02-27T12:02:00Z",
+      "size_kb": 80.0
+    },
+    {
+      "snapshot_index": 10,
+      "filename": "snapshot_10_1300.json",
+      "snapshot_at": "2025-02-27T13:00:00Z",
+      "size_kb": 85.8
+    },
+    {
+      "snapshot_index": 11,
+      "filename": "snapshot_11_1345.json",
+      "snapshot_at": "2025-02-27T13:45:00Z",
+      "size_kb": 78.5
+    },
+    {
+      "snapshot_index": 12,
+      "filename": "snapshot_12_1442.json",
+      "snapshot_at": "2025-02-27T14:42:00Z",
+      "size_kb": 85.2
+    },
+    {
+      "snapshot_index": 13,
+      "filename": "snapshot_13_1530.json",
+      "snapshot_at": "2025-02-27T15:30:00Z",
+      "size_kb": 90.1
+    },
+    {
+      "snapshot_index": 14,
+      "filename": "snapshot_14_1615.json",
+      "snapshot_at": "2025-02-27T16:15:00Z",
+      "size_kb": 99.0
+    },
+    {
+      "snapshot_index": 15,
+      "filename": "snapshot_15_1658.json",
+      "snapshot_at": "2025-02-27T16:58:00Z",
+      "size_kb": 87.3
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+SHAPE,LEVEL,LEVEL DESCRIPTION,COMPILED,COVERAGE%,CAST%,ARRAY%,ALIAS%,NULL%,SYNTAX%,COMPOSIT%,PROMPT,NOTES
+1,0,NO CONTEXT,YES,30,25,20,10,10,5,100,"I have a Snowflake table called SHAPE1 with a column called JSONPAYLOAD of type VARIANT. 
+Write a CREATE OR REPLACE VIEW that shreds all fields out of RAW_JSON into typed columns.
+",
+1,1,SAMPLE ROW,YES,30,25,20,10,10,5,100,"I have a Snowflake table called SHAPE1 with a column JSONPAYLOAD (VARIANT).
+Here is a sample row:
+{
+    ""email"": ""priya.nair@example.com"",
+    ""age"": 34,
+    ""is_active"": true
+}
+Write a CREATE OR REPLACE VIEW that shreds all fields into typed columns.",
+1,2,FIELD LIST ,YES,30,25,20,10,10,5,100,"Table: SHAPE1, column: JSONPAYLOAD (VARIANT).
+Fields present:
+  customer_id, full_name, email, age, is_active, signup_date, signup_date
+
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.",
+1,3,Field List + Type,NO,30,0,20,10,10,5,75,"Table: SHAPE1, column: JSONPAYLOAD (VARIANT).
+Fields present:
+  customer_id(STRING), full_name(STRING), email(STRING), age(INT), is_active(BOOLEAN), signup_date(TIMESTAMP), credit_score(FLOAT)
+Use TRY_CAST for nullable fields.
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.","Detail Field List and Data Type
+First run Error: SQL compilation error: Function TRY_CAST cannot be used with arguments of types VARIANT and NUMBER(38,0)
+Fixed. Replaced TRY_CAST with Snowflake's TRY_TO_* functions which handle VARIANT properly:
+TRY_TO_NUMBER() for integers
+TRY_TO_TIMESTAMP() for timestamps
+TRY_TO_DOUBLE() for floats
+"
+1,4,Full Context,NO,30,0,20,10,10,5,75,"Table: SHAPE1, column: JSONPAYLOAD (VARIANT).
+Fields present:
+  customer_id(STRING), full_name(STRING), email(STRING), age(INT), is_active(BOOLEAN), signup_date(TIMESTAMP), credit_score(FLOAT)
+Use 	TRY_CAST for nullable fields.
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.
+
+Business context: This is a CUSTOMER Credit Score table. One row per customer. Table DDL: CREATE TABLE SHAPE1 ( ID INT,  JSONPAYLOAD VARIANT);","Detail Field List and Data Type
+First run Error: SQL compilation error: Function TRY_CAST cannot be used with arguments of types VARIANT and NUMBER(38,0)
+Fixed. Replaced TRY_CAST with Snowflake's TRY_TO_* functions which handle VARIANT properly:
+TRY_TO_NUMBER() for integers
+TRY_TO_TIMESTAMP() for timestamps
+TRY_TO_DOUBLE() for floats
+"
+2,0,NO CONTEXT,YES,30,25,20,10,10,5,100,"I have a Snowflake table called SHAPE2 with a column called JSONPAYLOAD of type VARIANT. 
+Write a CREATE OR REPLACE VIEW that shreds all fields out of JSONPAYLOAD into typed columns.",
+2,1,SAMPLE ROW,YES,30,25,20,10,10,5,100,"I have a Snowflake table called JSONSHREDDINGSAMPLEDB.RAWPAYLOADS.SHAPE2 with a column JSONPAYLOAD (VARIANT).
+Here is a sample row:
+{
+  ""order_id"": ""ORD-88821"",
+  ""placed_at"": ""2024-11-03T14:22:00Z"",
+  ""customer"": {
+Write a CREATE OR REPLACE VIEW that shreds all fields into typed columns.",
+2,2,FIELD LIST ,YES,30,25,20,10,10,5,100,"Table: SHAPE2, column: JSONPAYLOAD (VARIANT).
+Fields present:
+  order_id, placed_at, customer_id, customer_tier, customer_region, payment_method, payment_currency, payment_amount, payment_authorization, status
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.",
+2,3,Field List + Type,NO,30,25,20,10,10,5,75,"Table: SHAPE2, column: JSONPAYLOAD (VARIANT).
+Fields present:
+order_id (STRING), placed_at(STRING), customer_id(STRING), customer_tier(STRING), customer_region(STRING), payment_method(STRING), payment_currency(STRING), payment_amount(float), payment_authorization(BOOLEAN), status(STRING)
+
+Use TRY_CAST for nullable fields.
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.","The issue is that TRY_CAST doesn't work directly with VARIANT. You need to first cast the VARIANT to STRING, then use TRY_TO_TIMESTAMP instead.
+
+Fixed. Use TRY_TO_TIMESTAMP, TRY_TO_DOUBLE, and TRY_TO_BOOLEAN instead of TRY_CAST when working with VARIANT data. These functions accept STRING input, so cast the VARIANT to STRING first with ::STRING."
+2,4,Full Context,NO,30,25,20,10,10,5,75,"Table: SHAPE2, column: JSONPAYLOAD (VARIANT).
+Fields present:
+order_id (STRING), placed_at(STRING), customer_id(STRING), customer_tier(STRING), customer_region(STRING), payment_method(STRING), payment_currency(STRING), payment_amount(float), payment_authorization(BOOLEAN), status(STRING)
+
+Use TRY_CAST for nullable fields.
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays. 
+
+Business context: This is a Customer Order table. One row per Order. The Customer is an entity and Payment is another entity which are related to the order. Table DDL: CREATE TABLE SHAPE2 ( ID INT, JSONPAYLOAD VARIANT );","The issue is that TRY_CAST doesn't work directly with VARIANT. You need to first cast the VARIANT to STRING, then use TRY_TO_TIMESTAMP instead.
+
+Fixed. Use TRY_TO_TIMESTAMP, TRY_TO_DOUBLE, and TRY_TO_BOOLEAN instead of TRY_CAST when working with VARIANT data. These functions accept STRING input, so cast the VARIANT to STRING first with ::STRING."
+3,0,NO CONTEXT,YES,30,25,0,10,10,5,80,"I have a Snowflake table called SHAPE3 with a column called JSONPAYLOAD of type VARIANT. 
+Write a CREATE OR REPLACE VIEW that shreds all fields out of JSONPAYLOAD into typed columns.",ARRAYS NOT FLATTENED
+3,1,SAMPLE ROW,YES,30,25,0,10,10,5,80,"I have a Snowflake table called SHAPE3 with a column called JSONPAYLOAD of type VARIANT. Here is a sample row: ""category"": ""Electronics"",
+    ""tags"": [
+        ""wireless"",
+Write a CREATE OR REPLACE VIEW that shreds all fields out of JSONPAYLOAD into typed columns.","SQL Worksheet Context is considered, and if the related tables/views/columns are never used in the sheet, the generation is not intuitive."
+3,2,FIELD LIST ,NO,30,20,20,10,10,5,95,"Table: SHAPE3, column: JSONPAYLOAD (VARIANT).
+Fields present: product_id, name, category, tags, in_stock, price, warehouse_count
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.
+","Numeric value 'PRD-4421' is not recognized.
+Generalized Inference:
+*_id columns are being infered as Numerics
+
+Explicit call out for Flattening Array"
+3,3,Field List + Type,NO,30,20,20,10,10,5,95,"Table: SHAPE3, column: JSONPAYLOAD (VARIANT).
+Fields present: product_id (STRING), name(STRING), category(STRING), tags (array), in_stock(BOOLEAN), price(FLOAT), warehouse_count (INT)
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays. Use TRY_CAST for nullable fields. Generate the CREATE OR REPLACE VIEW.
+","SQL compilation error: Function TRY_CAST cannot be used with arguments of types VARIANT and BOOLEAN
+Fixed. Replaced TRY_CAST with TRY_TO_BOOLEAN, TRY_TO_DOUBLE, and TRY_TO_NUMBER, each with ::STRING cast first."
+3,4,Full Context,NO,30,20,20,10,10,5,95,"Table: SHAPE3, column: JSONPAYLOAD (VARIANT).
+Fields present: product_id (STRING), name(STRING), category(STRING), tags (array), in_stock(BOOLEAN), price(FLOAT), warehouse_count (INT)
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays. Use TRY_CAST for nullable fields. Generate the CREATE OR REPLACE VIEW.
+Business context: This is a products table. 
+The tags array can have 0–20 elements; flatten it so there is one row per tag.
+Keep all product-level fields repeated on every tag row (fan-out pattern).
+For nulls, use TRY_CAST and leave the column as NULL rather than defaulting.
+Table DDL:
+  CREATE TABLE SHAPE3 (
+    ID INT,
+    JSONPAYLOAD VARIANT
+  );","SQL compilation error: Function TRY_CAST cannot be used with arguments of types VARIANT and BOOLEAN
+Fixed. Replaced TRY_CAST with TRY_TO_BOOLEAN, TRY_TO_DOUBLE, and TRY_TO_NUMBER, each with ::STRING cast."
+4,0,NO CONTEXT,YES,30,15,20,10,10,5,95,"I have a Snowflake table called SHAPE4 with a column called JSONPAYLOAD of type VARIANT. 
+Write a CREATE OR REPLACE VIEW that shreds all fields out of JSONPAYLOAD into typed columns.
+",Don’t use Worksheet Copilot. Using Cortex Code bubble explicitly gave a very good output
+4,1,SAMPLE ROW,YES,30,15,20,10,10,5,95,"I have a Snowflake table called SHAPE4 with a column called JSONPAYLOAD of type VARIANT. 
+Here is a sample row:
+{
+    ""invoice_id"": ""INV-20041"",
+    ""issued_date"": ""2025-01-20"",
+    ""vendor"": ""Acme Supplies Ltd"",
+    ""line_items"": [
+        {
+            ""line_no"": 1,
+            ""sku"": ""SKU-001"",
+            ""description"": ""Office Chair"",
+            ""qty"": 3,
+            ""unit_price"": 249.00,
+            ""discount_pct"": 10.0
+        },
+        {
+            ""line_no"": 2,
+            ""sku"": ""SKU-002"",
+            ""description"": ""Standing Desk"",
+            ""qty"": 1,
+            ""unit_price"": 599.00,
+            ""discount_pct"": 0.0
+        }
+    ],
+    ""total_amount"": 1046.10,
+    ""currency"": ""USD""
+}
+Write a CREATE OR REPLACE VIEW that shreds all fields into typed columns.",FLOAT inferred as NUMBER with no decimal places
+4,2,FIELD LIST ,YES,30,15,20,10,10,5,95,"Table: SHAPE4, column: JSONPAYLOAD (VARIANT).
+Fields present:
+invoice_id, issued_date, vendor, line_items, line_items.line_no, line_items.sku, line_items.description, line_items.qty, line_items.unit_price, line_items.discount_pct, total_amount, currency
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.
+",FLOAT inferred as NUMBER with no decimal places
+4,3,Field List + Type,YES,30,20,20,10,10,5,100,"Table: SHAPE4, column: JSONPAYLOAD (VARIANT).
+Fields present:
+invoice_id(STRING), issued_date(DATE), vendor(STRING), line_items(ARRAY), line_items.line_no(INT), line_items.sku(STRING), line_items.description(STRING), line_items.qty(INT), line_items.unit_price(FLOAT), line_items.discount_pct(FLOAT), total_amount(FLOAT), currency(STRING)
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.",
+4,4,Full Context,YES,30,20,20,10,10,5,100,"Table: SHAPE4, column: JSONPAYLOAD (VARIANT).
+Fields present:
+invoice_id(STRING), issued_date(DATE), vendor(STRING), line_items(ARRAY), line_items.line_no(INT), line_items.sku(STRING), line_items.description(STRING), line_items.qty(INT), line_items.unit_price(FLOAT), line_items.discount_pct(FLOAT), total_amount(FLOAT), currency(STRING)
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.
+
+Business context: This is a invoice table. One row per line_item. 
+The line_items array can have 0–20 elements; flatten it so there is one row per action.
+Keep all invoice-level fields repeated on every action row (fan-out pattern).
+For nulls, use TRY_CAST and leave the column as NULL rather than defaulting.
+Table DDL:
+  CREATE TABLE SHAPE4 (
+    ID INT,
+    JSONPAYLOAD VARIANT
+  );",This enhanced the query to cover some edge cases like null line items. 
+5,0,NO CONTEXT,YES,25,15,0,10,10,5,65,"I have a Snowflake table called SHAPE5 with a column called JSONPAYLOAD of type VARIANT. 
+Write a CREATE OR REPLACE VIEW that shreds all fields out of JSONPAYLOAD into typed columns.",Can scroll through the data and identify until 1 level of nesting. 
+5,1,SAMPLE ROW,YES,30,20,20,10,10,5,100,"I have a Snowflake table called SHAPE5 with a column called JSONPAYLOAD of type VARIANT. Here is a sample row: { ""event_id"": ""EVT-9920"", ""event_type"": ""user_session"", ""occurred_at"": ""2025-02-14T09:15:33Z"", ""device"": { ""type"": ""mobile"", ""os"": ""iOS"", ""version"": ""17.3"", ""fingerprint"": ""a3f92c"" }, ""user"": { ""uid"": ""U-5511"", ""segment"": ""power_user"", ""attributes"": { ""language"": ""en-IN"", ""timezone"": ""Asia/Kolkata"", ""beta_features_enabled"": true } }, ""actions"": [ { ""seq"": 1, ""action_type"": ""page_view"", ""target"": ""/dashboard"", ""duration_ms"": 3200, ""metadata"": { ""referrer"": ""push_notification"", ""campaign_id"": ""CMP-44"" } }, { ""seq"": 2, ""action_type"": ""click"", ""target"": ""#export-btn"", ""duration_ms"": null, ""metadata"": { ""referrer"": null, ""campaign_id"": null } } ], ""session_duration_ms"": 84200, ""error"": null } Write a CREATE OR REPLACE VIEW that shreds all fields out of JSONPAYLOAD into typed columns.",Row in entirety in the prompt can yield good output
+5,2,FIELD LIST ,YES,30,20,20,10,10,0,95,"Table: SHAPE5, column: JSONPAYLOAD (VARIANT). Fields present: EVENT_ID, EVENT_TYPE, OCCURRED_AT, DEVICE_TYPE, DEVICE_OS, DEVICE_VERSION, DEVICE_FINGERPRINT, USER_UID, USER_SEGMENT, USER_LANGUAGE, USER_TIMEZONE, USER_BETA_FEATURES_ENABLED, ACTION_SEQ, ACTION_TYPE, ACTION_TARGET, ACTION_DURATION_MS, ACTION_REFERRER, ACTION_CAMPAIGN_ID, SESSION_DURATION_MS, ERROR
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.
+","Tends to overfit by unnecessary flattening, went off generating the syntax which didn’t error, but didn’t give any output - 0 rows. "
+5,3,Field List + Type,YES,30,20,20,10,10,0,95,"Table: SHAPE5, column: JSONPAYLOAD (VARIANT). Fields present: EVENT_ID (STRING), EVENT_TYPE(STRING), OCCURRED_AT(TIMESTAMP), DEVICE_TYPE(STRING), DEVICE_OS(STRING), DEVICE_VERSION(STRING), DEVICE_FINGERPRINT(STRING), USER_UID(STRING), USER_SEGMENT(STRING), USER_LANGUAGE(STRING), USER_TIMEZONE(STRING), USER_BETA_FEATURES_ENABLED(BOOLEAN), ACTION_SEQ(INT), ACTION_TYPE(STRING), ACTION_TARGET(STRING), ACTION_DURATION_MS(INT), ACTION_REFERRER(STRING), ACTION_CAMPAIGN_ID(STRING), SESSION_DURATION_MS(STRING), ERROR(STRING)
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.
+","Tends to overfit by unnecessary flattening, went off generating the syntax which didn’t error, but didn’t give any output - 0 rows. "
+5,4,Full Context,YES,30,20,10,10,10,0,80,"Table: SHAPE5, column: JSONPAYLOAD (VARIANT).
+Fields present:
+EVENT_ID (STRING), EVENT_TYPE(STRING), OCCURRED_AT(TIMESTAMP), DEVICE_TYPE(STRING), DEVICE_OS(STRING), DEVICE_VERSION(STRING), DEVICE_FINGERPRINT(STRING), USER_UID(STRING), USER_SEGMENT(STRING), USER_LANGUAGE(STRING), USER_TIMEZONE(STRING), USER_BETA_FEATURES_ENABLED(BOOLEAN), ACTION_SEQ(INT), ACTION_TYPE(STRING), ACTION_TARGET(STRING), ACTION_DURATION_MS(INT), ACTION_REFERRER(STRING), ACTION_CAMPAIGN_ID(STRING), SESSION_DURATION_MS(STRING), ERROR(STRING)
+
+Business context: This is a clickstream events table. One row per event. 
+The actions array can have 0–20 elements; flatten it so there is one row per action.
+Keep all invoice-level fields repeated on every action row (fan-out pattern).
+For nulls, use TRY_CAST and leave the column as NULL rather than defaulting.
+Table DDL:
+  CREATE TABLE SHAPE5 (
+    ID INT
+    JSONPAYLOAD VARIANT
+  );
+
+",Array nesting incomplete
+6,0,NO CONTEXT,YES,25,20,0,10,10,5,70,"I have a Snowflake table called ECOMPORTAL with a column called JSONPAYLOAD of type VARIANT. 
+Write a CREATE OR REPLACE VIEW that shreds all fields out of JSONPAYLOAD into typed columns.","Arrays weren’t flattened. Asking for specific domain extraction, it was able to extract all the attributes and flatten the array. NUMBERs tend to Round."
+6,1,SAMPLE ROW,YES,10,20,20,10,10,5,75,"I have a Snowflake table called ECOMPORTAL with a column called JSONPAYLOAD of type VARIANT. Shred the JSON and suggest a query. Extract different domains and create respective views.
+",Too much of distillation. Tends to skip some domains at times. NUMBERs tend to Round.
+6,2,FIELD LIST ,YES,30,20,20,10,10,5,95,"Table: JSONSHREDDINGSAMPLEDB.RAWPAYLOADS.ECOMPORTAL, column: JSONPAYLOAD(VARIANT).
+Fields present:
+metadata.snapshot_id, ...
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.","Gave a huge result, combined all domains in 1 output, but suggests to break into domains by itself. NUMBERs tend to Round."
+6,3,Field List + Type,YES,30,20,20,10,10,5,95,"Table: JSONSHREDDINGSAMPLEDB.RAWPAYLOADS.ECOMPORTAL, column: JSONPAYLOAD(VARIANT).
+Fields present:
+metadata.snapshot_id STRING, metadata.generated_at TIMESTAMP, ...
+Use TRY_CAST for nullable fields. Generate the CREATE OR REPLACE VIEW.
+Write a CREATE OR REPLACE VIEW shredding all fields. Use LATERAL FLATTEN for arrays.",Breaks down into Domains. NUMBERs tend to ROUND and TRY_CAST doesn’t work for VARIANTs.
+6,4,Full Context,YES,30,25,20,10,10,5,100,"You are a data transformation engine.
+
+Given:
+1. A JSON snapshot representing webpage state. The table JSONSHREDDINGSAMPLEDB.RAWPAYLOADS.ECOMPORTAL contains JSONPAYLOAD column with JSON data.
+2. A mapping specification defining entity extraction rules.
+
+Your task:
+- Generate Snowflake SQL using LATERAL FLATTEN
+- Apply correct datatype casting
+- Preserve parent snapshot_id
+- Handle nullable fields safely
+
+Mapping Spec:
+{
+  ""mapping_version"": ""1.0"",
+  ""dataset"": ""JSONSHREDDINGSAMPLEDB.RAWPAYLOADS.ECOMPORTAL"",
+  ""root_path"": ""webpage.tabs"",
+  ""entities"": [
+    {
+      ""entity_name"": ""sales_pipeline"",
+      ""domain"": ""sales"",
+
+Output:
+Snowflake SQL only.","All distilled according to the Prompt, Datatype prescribed, precision asked."

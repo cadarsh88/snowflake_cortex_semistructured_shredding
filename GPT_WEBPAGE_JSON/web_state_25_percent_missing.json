@@ -1,0 +1,10 @@
+{
+  "webpage": {
+    "page_id": "enterprise_dashboard",
+    "user_session": {
+      "user_id": "user_4",
+      "role": "admin",
+      "region": "IN"
+    }
+  }
+}

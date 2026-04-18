@@ -1,0 +1,488 @@
+[
+  {
+    "path": "metadata",
+    "presence": {
+      "5_percent": false,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": true
+    }
+  },
+  {
+    "path": "metadata.environment",
+    "presence": {
+      "5_percent": false,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": true
+    }
+  },
+  {
+    "path": "metadata.snapshot_id",
+    "presence": {
+      "5_percent": false,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": true
+    }
+  },
+  {
+    "path": "webpage",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": true,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.page_id",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": true,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.kpis",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.kpis.avg_session_time_sec",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.kpis.bounce_rate",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.kpis.conversion_rate",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.models",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.models[].accuracy",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.models[].drift_score",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.models[].model_id",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.analytics.sections.models[].status",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer.sections",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer.sections.active_users",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer.sections.tickets",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer.sections.tickets[].priority",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer.sections.tickets[].satisfaction_score",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer.sections.tickets[].status",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.customer.sections.tickets[].ticket_id",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.expenses",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.expenses[].amount",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.expenses[].approved",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.expenses[].category",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.revenue",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.revenue.currency",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.revenue.mtm",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.finance.sections.revenue.ytd",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.operations",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.operations.sections",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.operations.sections.servers",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.operations.sections.servers[].cpu_usage",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.operations.sections.servers[].memory_usage",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.operations.sections.servers[].server_id",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.operations.sections.servers[].status",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales.sections",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales.sections.pipeline",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales.sections.pipeline[].amount",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales.sections.pipeline[].deal_id",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales.sections.pipeline[].expected_close_date",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales.sections.pipeline[].probability",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.tabs.sales.sections.pipeline[].stage",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": false,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.user_session",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": true,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.user_session.region",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": true,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.user_session.role",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": true,
+      "50_percent": false
+    }
+  },
+  {
+    "path": "webpage.user_session.user_id",
+    "presence": {
+      "5_percent": true,
+      "10_percent": false,
+      "25_percent": true,
+      "50_percent": false
+    }
+  }
+]

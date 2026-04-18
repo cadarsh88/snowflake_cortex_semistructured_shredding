@@ -1,0 +1,179 @@
+{
+  "webpage": {
+    "page_id": "enterprise_dashboard",
+    "user_session": {
+      "user_id": "user_4",
+      "role": "admin",
+      "region": "EU"
+    },
+    "tabs": {
+      "sales": {
+        "sections": {
+          "pipeline": [
+            {
+              "deal_id": "DEAL-1589",
+              "stage": "lost",
+              "amount": 8167.02,
+              "probability": 0.93,
+              "expected_close_date": "2026-03-15"
+            },
+            {
+              "deal_id": "DEAL-1976",
+              "stage": "proposal",
+              "probability": 0.52,
+              "expected_close_date": "2026-03-15"
+            },
+            {
+              "deal_id": "DEAL-1462",
+              "stage": "lost",
+              "amount": 220912.6,
+              "probability": 0.68,
+              "expected_close_date": "2026-03-15"
+            },
+            {
+              "deal_id": "DEAL-1828",
+              "stage": "won",
+              "amount": 365990.43,
+              "probability": 0.46,
+              "expected_close_date": "2026-03-15"
+            }
+          ]
+        }
+      },
+      "finance": {
+        "sections": {
+          "revenue": {
+            "mtm": 811255.9,
+            "ytd": 681423.31,
+            "currency": "USD"
+          },
+          "expenses": [
+            {
+              "category": "salary",
+              "amount": 41757.73,
+              "approved": false
+            },
+            {
+              "category": "misc",
+              "amount": 27899.83,
+              "approved": false
+            },
+            {
+              "category": "marketing",
+              "amount": 31147.72,
+              "approved": false
+            },
+            {
+              "category": "misc",
+              "amount": 66483.21,
+              "approved": false
+            },
+            {
+              "category": "infra",
+              "amount": 72245.19,
+              "approved": true
+            }
+          ]
+        }
+      },
+      "operations": {
+        "sections": {
+          "servers": [
+            {
+              "server_id": "SRV-1",
+              "cpu_usage": 46.52,
+              "memory_usage": 47.32,
+              "status": "healthy"
+            },
+            {
+              "server_id": "SRV-7",
+              "cpu_usage": 91.35,
+              "memory_usage": 75.96,
+              "status": "critical"
+            },
+            {
+              "server_id": "SRV-17",
+              "cpu_usage": 28.15,
+              "status": "warning"
+            },
+            {
+              "server_id": "SRV-5",
+              "cpu_usage": 52.56,
+              "memory_usage": 95.57,
+              "status": "healthy"
+            },
+            {
+              "server_id": "SRV-4",
+              "cpu_usage": 16.94,
+              "memory_usage": 40.53,
+              "status": "critical"
+            }
+          ]
+        }
+      },
+      "customer": {
+        "sections": {
+          "active_users": 4786,
+          "tickets": [
+            {
+              "ticket_id": "TCK-13785",
+              "status": "open",
+              "satisfaction_score": 4.1
+            },
+            {
+              "ticket_id": "TCK-19246",
+              "priority": "P1",
+              "status": "closed"
+            },
+            {
+              "ticket_id": "TCK-17353",
+              "status": "open",
+              "satisfaction_score": 4.9
+            },
+            {
+              "ticket_id": "TCK-19500",
+              "priority": "P2",
+              "status": "open",
+              "satisfaction_score": 4.9
+            },
+            {
+              "ticket_id": "TCK-17503",
+              "priority": "P1",
+              "status": "in_progress",
+              "satisfaction_score": 2.8
+            }
+          ]
+        }
+      },
+      "analytics": {
+        "sections": {
+          "kpis": {
+            "conversion_rate": 0.06,
+            "bounce_rate": 0.5222,
+            "avg_session_time_sec": 530
+          },
+          "models": [
+            {
+              "model_id": "ML-135",
+              "accuracy": 0.978,
+              "drift_score": 0.263,
+              "status": "stable"
+            },
+            {
+              "model_id": "ML-175",
+              "accuracy": 0.659,
+              "drift_score": 0.468,
+              "status": "stable"
+            },
+            {
+              "model_id": "ML-133",
+              "accuracy": 0.7243,
+              "drift_score": 0.584,
+              "status": "retrain"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

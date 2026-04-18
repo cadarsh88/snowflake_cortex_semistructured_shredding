@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EnterpriseDashboardSnapshot>
+    <Metadata>
+        <SnapshotID>b389566b-066c-417c-9b03-fc7f4df56951</SnapshotID>
+        <GeneratedAt>2026-02-27T14:20:00</GeneratedAt>
+        <Environment>dev</Environment>
+    </Metadata>
+
+    <Sales>
+        <Pipeline>
+            
+            <Deal>
+                <DealID>DEAL-1405</DealID>
+                <Stage>prospect</Stage>
+                
+                
+            </Deal>
+        
+            <Deal>
+                <DealID>DEAL-1762</DealID>
+                <Stage>won</Stage>
+                <Amount>corrupt_77362.4</Amount>
+                <Probability>0.47</Probability>
+            </Deal>
+        
+            <Deal>
+                <DealID>DEAL-1941</DealID>
+                <Stage>lost</Stage>
+                <Amount>10404.76</Amount>
+                <Probability>0.42</Probability>
+            </Deal>
+        
+        </Pipeline>
+    </Sales>
+
+    <Finance>
+        <Revenue>
+            <MTM>651347.4</MTM>
+            <YTD>465524.95</YTD>
+            <Currency>USD</Currency>
+        </Revenue>
+        <Expenses>
+            
+            <Expense>
+                <Category>salary</Category>
+                <Amount>42409.72</Amount>
+                
+            </Expense>
+        
+            <Expense>
+                <Category>infra</Category>
+                <Amount>35734.47</Amount>
+                <Approved>corrupt_false</Approved>
+            </Expense>
+        
+            <Expense>
+                
+                <Amount>71231.25</Amount>
+                <Approved>true</Approved>
+            </Expense>
+        
+        </Expenses>
+    </Finance>
+
+    <Operations>
+        <Servers>
+            
+            <Server>
+                <ServerID>SRV-6</ServerID>
+                <CPUUsage>32.79</CPUUsage>
+                <MemoryUsage>84.75</MemoryUsage>
+                <Status>critical</Status>
+            </Server>
+        
+            <Server>
+                <ServerID>SRV-11</ServerID>
+                <CPUUsage>27.61</CPUUsage>
+                <MemoryUsage>57.6</MemoryUsage>
+                <Status>healthy</Status>
+            </Server>
+        
+            <Server>
+                <ServerID>SRV-10</ServerID>
+                <CPUUsage>28.41</CPUUsage>
+                <MemoryUsage>80.24</MemoryUsage>
+                <Status>critical</Status>
+            </Server>
+        
+        </Servers>
+    </Operations>
+
+    <Customer>
+        <ActiveUsers>4182</ActiveUsers>
+        <Tickets>
+            <Ticket>
+                <TicketID>TCK-16918</TicketID>
+                <Priority>P3</Priority>
+                <Status>closed</Status>
+            </Ticket>
+        </Tickets>
+    </Customer>
+
+    <Analytics>
+        <KPIs>
+            <ConversionRate>0.2236</ConversionRate>
+            <BounceRate>0.5791</BounceRate>
+        </KPIs>
+        <Models>
+            <Model>
+                <ModelID>ML-194</ModelID>
+                <Accuracy>corrupt_0.9682</Accuracy>
+                <DriftScore>0.775</DriftScore>
+            </Model>
+        </Models>
+    </Analytics>
+
+</EnterpriseDashboardSnapshot>

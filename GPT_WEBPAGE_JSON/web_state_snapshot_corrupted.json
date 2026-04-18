@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "snapshot_id": "93fee7c5-419a-45fa-91f1-f4fee04db42a",
+    "generated_at": "2026-02-27T09:00:00",
+    "environment": "uat",
+    "schema_version": "1.0"
+  },
+  "webpage": {
+    "page_id": "enterprise_dashboard",
+    "user_session": {
+      "user_id": "user_4",
+      "role": "admin",
+      "region": "EU"
+    },
+    "tabs": {
+      "sales": {
+        "entity": "sales",
+        "sections": {
+          "pipeline": [
+            {
+              "deal_id": "DEAL-1353",
+              "stage": "won",
+              "probability": 0.53,
+              "expected_close_date": null
+            },
+            {
+              "deal_id": "DEAL-1442",
+              "stage": "won",
+              "probability": 0.4,
+              "expected_close_date": null
+            },
+            {
+              "deal_id": "DEAL-1898",
+              "stage": "won",
+              "amount": 447349.97,
+              "probability": 0.34,
+              "expected_close_date": "2026-03-11"
+            }
+          ],
+          "regional_summary": {
+            "IN": 341655.73,
+            "US": 362376.62,
+            "EU": 291315.82
+          }
+        }
+      },
+      "finance": {
+        "entity": "finance",
+        "sections": {
+          "revenue": {
+            "mtm": 450109.98,
+            "ytd": 117569.06,
+            "currency": "USD"
+          },
+          "expenses": [
+            {
+              "category": "infra",
+              "amount": 179495.25,
+              "approved": true
+            },
+            {
+              "category": "infra",
+              "amount": 259777.68,
+              "approved": false
+            },
+            {
+              "category": "salary",
+              "amount": 133219.24,
+              "approved": true
+            }
+          ]
+        }
+      },
+      "operations": {
+        "entity": "operations",
+        "sections": {
+          "servers": [
+            {
+              "server_id": "SRV-5",
+              "cpu_usage": 83.0,
+              "memory_usage": 58.23,
+              "status": "critical"
+            },
+            {
+              "server_id": "SRV-13",
+              "cpu_usage": 72.51,
+              "memory_usage": 55.8,
+              "status": "warning"
+            },
+            {
+              "server_id": "SRV-12",
+              "cpu_usage": 15.74,
+              "memory_usage": 95.38,
+              "status": "critical"
+            },
+            {
+              "server_id": "SRV-19",
+              "cpu_usage": 33.42,
+              "memory_usage": 31.24,
+              "status": "healthy"
+            }
+          ],
+          "incidents": [
+            {
+              "incident_id": "b589eab7-2792-4c9a-995b-723e71034b21",
+              "severity": "high",
+              "resolved": true,
+              "resolution_time_minutes": 10
+            },
+            {
+              "incident_id": "ffb77a79-fbfa-4a5c-94e5-0ac85726d304",
+              "severity": "low",
+              "resolved": false,
+              "resolution_time_minutes": 99
+            },
+            {
+              "incident_id": "81e31880-c41e-42b8-a34d-5b8c407ac65e",
+              "severity": "high",
+              "resolved": false,
+              "resolution_time_minutes": null
+            },
+            {
+              "incident_id": "efe68a97-0bc0-4d75-a986-a7828a524117",
+              "severity": "medium",
+              "resolved": false,
+              "resolution_time_minutes": 51
+            }
+          ]
+        }
+      },
+      "customer": {
+        "entity": "customer",
+        "sections": {
+          "active_users": 3850,
+          "new_signups": 39,
+          "tickets": [
+            {
+              "ticket_id": "TCK-18952",
+              "status": "in_progress",
+              "satisfaction_score": 1.6
+            },
+            {
+              "ticket_id": "TCK-18108",
+              "priority": "P3",
+              "status": "open"
+            }
+          ]
+        }
+      },
+      "analytics": {
+        "entity": "analytics",
+        "sections": {
+          "kpis": {
+            "conversion_rate": 0.2199,
+            "bounce_rate": 0.5377,
+            "avg_session_time_sec": 100
+          },
+          "models": [
+            {
+              "model_id": "ML-156",
+              "accuracy": 0.8358,
+              "drift_score": null
+            },
+            {
+              "model_id": "ML-186",
+              "accuracy": 0.777,
+              "drift_score": null,
+              "status": "retrain"
+            },
+            {
+              "model_id": "ML-163",
+              "accuracy": 0.6537,
+              "drift_score": 0.432,
+              "status": "stable"
+            },
+            {
+              "model_id": "ML-134",
+              "accuracy": 0.7101,
+              "status": "retrain"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

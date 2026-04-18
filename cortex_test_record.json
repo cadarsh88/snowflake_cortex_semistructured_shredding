@@ -1,0 +1,601 @@
+{
+  "feed_version": "3.1",
+  "feed_id": "FEED-20250227-0009",
+  "generated_at": "2025-02-27T14:42:00Z",
+  "schema_version": "2025-02",
+  "source_system": "order-management-service",
+  "environment": "production",
+  "order": {
+    "order_id": "ORD-2025-88421",
+    "order_number": "PO-REF-44821",
+    "order_type": "purchase_order",
+    "status": "partially_fulfilled",
+    "priority": "high",
+    "placed_at": "2025-01-20T09:15:33+05:30",
+    "confirmed_at": "2025-01-20T11:02:00Z",
+    "expected_delivery_date": "15-Feb-2025",
+    "closed_at": null,
+    "po_number": null,
+    "contract_ref": "CTR-2024-0091",
+    "currency": "USD",
+    "exchange_rate": null,
+    "fiscal_year": "FY2025",
+    "fiscal_quarter": "Q1",
+    "is_blanket_order": false,
+    "is_emergency": true,
+    "requires_inspection": "Y",
+    "export_controlled": "0",
+    "total_line_items": 4,
+    "total_quantity": 37.5,
+    "subtotal": "$12,480.00",
+    "tax_total": "1,747.20",
+    "shipping_total": 320.0,
+    "grand_total": 14547.2,
+    "discount_total": null,
+    "tags": [
+      "urgent",
+      "capital-expenditure",
+      "pre-approved",
+      "multi-site"
+    ],
+    "cc_emails": [
+      "procurement@acme.com",
+      "finance-approvals@acme.com",
+      "  warehouse@acme.com  "
+    ],
+    "attachments": [
+      "PO_88421_v2.pdf",
+      "supplier_quote_44821.pdf",
+      "budget_approval_email.eml"
+    ],
+    "delivery_site_codes": [
+      "SITE-BLR-01",
+      "SITE-MUM-03"
+    ],
+    "credit_notes": [],
+    "buyer": {
+      "buyer_id": "EMP-04821",
+      "name": "  Priya Nair  ",
+      "email": "priya.nair@@acme.com",
+      "department": "Procurement",
+      "cost_center": "CC-4402",
+      "phone": "(080) 4120-9900",
+      "delegation_level": "L3",
+      "is_active": true
+    },
+    "vendor": {
+      "vendor_id": "VND-00312",
+      "name": "Europarts GmbH",
+      "vendor_code": "EP-DE-312",
+      "tier": "strategic",
+      "country": "DE",
+      "currency": "EUR",
+      "payment_terms": "NET45",
+      "incoterms": "CIF",
+      "tax_registration": "DE-UST-881234",
+      "is_preferred": true,
+      "is_sanctioned": false,
+      "contract_expiry": "2026-12-31",
+      "contact": {
+        "name": "Klaus Weber",
+        "email": "k.weber@europarts.de",
+        "phone": "+49-89-4120-9900",
+        "timezone": "Europe/Berlin"
+      },
+      "bank_details": {
+        "bank_name": "Deutsche Bank",
+        "iban_masked": "DE89****4930",
+        "swift": "DEUTDEDB",
+        "currency": "EUR",
+        "verified": true
+      },
+      "performance": {
+        "on_time_delivery_pct": 94.2,
+        "quality_score": 4.1,
+        "defect_rate_pct": 0.8,
+        "last_audit_date": "2024-09-15",
+        "audit_result": "satisfactory"
+      }
+    },
+    "billing_address": null,
+    "shipping_address": {
+      "address_id": "ADDR-8821",
+      "line1": "Plot 14, Electronics City Phase 1",
+      "line2": "Near Infosys Campus",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "postal_code": "560100",
+      "country": "IN",
+      "geo": {
+        "lat": 12.84449,
+        "lon": 77.663101,
+        "accuracy_meters": 15.0
+      },
+      "contact_on_site": "Warehouse Team",
+      "phone": "+91-80-4120-9901",
+      "delivery_instructions": "Dock C, ground floor. Call 30min before arrival.",
+      "is_verified": true
+    },
+    "line_items": [
+      {
+        "line_no": 1,
+        "line_id": "LI-88421-01",
+        "sku": "HW-COMP-44A",
+        "part_number": "EP-COMP-A-2024",
+        "description": "Industrial Compressor Unit, 15kW",
+        "category": "Heavy Machinery",
+        "qty_ordered": 2,
+        "qty_received": 1,
+        "qty_pending": 1,
+        "qty_rejected": 0,
+        "uom": "EA",
+        "unit_price": 4750.0,
+        "discount_pct": 5.0,
+        "line_subtotal": 9025.0,
+        "tax_components": [
+          {
+            "tax_type": "IGST",
+            "tax_rate_pct": 18.0,
+            "taxable_amount": 9025.0,
+            "tax_amount": 1624.5,
+            "tax_code": "GST-18-IGST",
+            "is_recoverable": true
+          }
+        ],
+        "quality_checks": [
+          {
+            "check_id": "QC-88421-01-A",
+            "inspection_type": "incoming",
+            "performed_by": "QC-TEAM-BLR",
+            "performed_at": "2025-02-10T10:30:00Z",
+            "result": "pass",
+            "defects_found": 0,
+            "sample_size": 1,
+            "certificate_ref": "CERT-QC-2025-0441",
+            "notes": null
+          }
+        ],
+        "is_capital_item": true,
+        "asset_category": "Plant & Machinery",
+        "gl_account": "GL-5100-MACH",
+        "delivery_date_requested": "2025-02-05",
+        "delivery_date_actual": "2025-02-10",
+        "is_late": true,
+        "late_by_days": 5,
+        "hsn_code": "8414.80",
+        "country_of_origin": "DE",
+        "notes": null
+      },
+      {
+        "line_no": 2,
+        "line_id": "LI-88421-02",
+        "sku": "HW-COMP-44B",
+        "part_number": "EP-BRACKET-B-2024",
+        "description": "Compressor Mounting Bracket, heavy-duty",
+        "category": "Components",
+        "qty_ordered": 2,
+        "qty_received": 2,
+        "qty_pending": 0,
+        "qty_rejected": 0,
+        "uom": "EA",
+        "unit_price": 320.0,
+        "discount_pct": 0.0,
+        "line_subtotal": 640.0,
+        "tax_components": [
+          {
+            "tax_type": "IGST",
+            "tax_rate_pct": 18.0,
+            "taxable_amount": 640.0,
+            "tax_amount": 115.2,
+            "tax_code": "GST-18-IGST",
+            "is_recoverable": true
+          }
+        ],
+        "quality_checks": [],
+        "is_capital_item": false,
+        "asset_category": null,
+        "gl_account": "GL-5200-COMP",
+        "delivery_date_requested": "2025-02-05",
+        "delivery_date_actual": "2025-02-05",
+        "is_late": false,
+        "late_by_days": 0,
+        "hsn_code": "7308.90",
+        "country_of_origin": "DE",
+        "notes": "Delivered with compressor unit on same shipment"
+      },
+      {
+        "line_no": 3,
+        "line_id": "LI-88421-03",
+        "sku": "SVC-INST-02",
+        "part_number": null,
+        "description": "On-site Installation Service — 8 hours",
+        "category": "Professional Services",
+        "qty_ordered": 8,
+        "qty_received": 8,
+        "qty_pending": 0,
+        "qty_rejected": 0,
+        "uom": "HR",
+        "unit_price": 150.0,
+        "discount_pct": null,
+        "line_subtotal": 1200.0,
+        "tax_components": [
+          {
+            "tax_type": "IGST",
+            "tax_rate_pct": 18.0,
+            "taxable_amount": 1200.0,
+            "tax_amount": 216.0,
+            "tax_code": "GST-18-IGST",
+            "is_recoverable": false
+          }
+        ],
+        "quality_checks": [
+          {
+            "check_id": "QC-88421-03-A",
+            "inspection_type": "acceptance",
+            "performed_by": "EMP-04821",
+            "performed_at": "2025-02-12T16:45:00+05:30",
+            "result": "pass",
+            "defects_found": null,
+            "sample_size": null,
+            "certificate_ref": null,
+            "notes": "Signed acceptance report on file"
+          }
+        ],
+        "is_capital_item": false,
+        "asset_category": null,
+        "gl_account": "GL-6100-SVCEXP",
+        "delivery_date_requested": "2025-02-10",
+        "delivery_date_actual": "2025-02-12",
+        "is_late": true,
+        "late_by_days": 2,
+        "hsn_code": "998714",
+        "country_of_origin": null,
+        "notes": "Service completed by Europarts field engineer Klaus Weber"
+      },
+      {
+        "line_no": 4,
+        "line_id": "LI-88421-04",
+        "sku": "SVC-TRAVEL-01",
+        "part_number": null,
+        "description": "Technician Travel — Frankfurt to Bengaluru (return)",
+        "category": "Travel & Expenses",
+        "qty_ordered": 1,
+        "qty_received": 1,
+        "qty_pending": 0,
+        "qty_rejected": 0,
+        "uom": "TRIP",
+        "unit_price": "$2,100.00",
+        "discount_pct": 0.0,
+        "line_subtotal": "2100",
+        "tax_components": [],
+        "quality_checks": [],
+        "is_capital_item": false,
+        "asset_category": null,
+        "gl_account": "GL-6200-TRAVEL",
+        "delivery_date_requested": "2025-02-10",
+        "delivery_date_actual": "2025-02-10",
+        "is_late": false,
+        "late_by_days": 0,
+        "hsn_code": null,
+        "country_of_origin": null,
+        "notes": "DISPUTED — travel cost not pre-approved per CTR-2024-0091 terms. Finance hold.",
+        "_disputed": true
+      }
+    ],
+    "shipments": [
+      {
+        "shipment_id": "SHP-88421-01",
+        "carrier": "DHL Express",
+        "carrier_code": "DHL",
+        "tracking_number": "1234567890",
+        "mode": "air_freight",
+        "status": "delivered",
+        "shipped_at": "2025-02-07T06:00:00Z",
+        "estimated_delivery": "10-Feb-2025",
+        "actual_delivery": "2025-02-10",
+        "weight_kg": 485.0,
+        "dimensions_cm": {
+          "length": 120,
+          "width": 80,
+          "height": 75
+        },
+        "insurance_value_usd": 12000.0,
+        "customs_cleared": true,
+        "customs_declaration_no": "CUST-2025-BLR-0441",
+        "duty_paid_usd": 960.0,
+        "line_item_refs": [
+          "LI-88421-01",
+          "LI-88421-02"
+        ],
+        "tracking_events": [
+          {
+            "event_seq": 1,
+            "event_type": "picked_up",
+            "occurred_at": "2025-02-07T06:00:00Z",
+            "location": {
+              "city": "Frankfurt",
+              "country": "DE",
+              "facility": "DHL HUB FRA",
+              "geo": {
+                "lat": 50.0333,
+                "lon": 8.5706
+              }
+            },
+            "description": "Shipment picked up from Europarts GmbH",
+            "exception": null
+          },
+          {
+            "event_seq": 2,
+            "event_type": "in_transit",
+            "occurred_at": "2025-02-07T14:22:00Z",
+            "location": {
+              "city": "Dubai",
+              "country": "AE",
+              "facility": "DHL HUB DXB",
+              "geo": {
+                "lat": 25.2532,
+                "lon": 55.3657
+              }
+            },
+            "description": "Transit through Dubai hub",
+            "exception": null
+          },
+          {
+            "event_seq": 3,
+            "event_type": "customs_hold",
+            "occurred_at": "2025-02-08T09:10:00+05:30",
+            "location": {
+              "city": "Bengaluru",
+              "country": "IN",
+              "facility": "BLR Air Cargo Customs",
+              "geo": {
+                "lat": 13.1986,
+                "lon": 77.7066
+              }
+            },
+            "description": "Held for customs inspection",
+            "exception": {
+              "exception_code": "CUST-HOLD",
+              "reason": "Documentation verification required",
+              "resolved_at": "2025-02-09T15:00:00+05:30",
+              "resolution": "Cleared after MEIS certificate submitted"
+            }
+          },
+          {
+            "event_seq": 4,
+            "event_type": "out_for_delivery",
+            "occurred_at": "2025-02-10T08:30:00+05:30",
+            "location": {
+              "city": "Bengaluru",
+              "country": "IN",
+              "facility": "DHL Delivery Hub BLR South",
+              "geo": {
+                "lat": 12.844,
+                "lon": 77.6631
+              }
+            },
+            "description": "Out for delivery to Electronics City",
+            "exception": null
+          },
+          {
+            "event_seq": 5,
+            "event_type": "delivered",
+            "occurred_at": "2025-02-10T11:45:00+05:30",
+            "location": {
+              "city": "Bengaluru",
+              "country": "IN",
+              "facility": "Acme Global - Dock C",
+              "geo": {
+                "lat": 12.8445,
+                "lon": 77.663
+              }
+            },
+            "description": "Delivered and signed by warehouse team",
+            "exception": null
+          }
+        ]
+      },
+      {
+        "shipment_id": "SHP-88421-02",
+        "carrier": "Europarts Internal Logistics",
+        "carrier_code": null,
+        "tracking_number": null,
+        "mode": "courier",
+        "status": "pending",
+        "shipped_at": null,
+        "estimated_delivery": null,
+        "actual_delivery": null,
+        "weight_kg": null,
+        "dimensions_cm": null,
+        "insurance_value_usd": null,
+        "customs_cleared": null,
+        "customs_declaration_no": null,
+        "duty_paid_usd": null,
+        "line_item_refs": [
+          "LI-88421-03",
+          "LI-88421-04"
+        ],
+        "tracking_events": []
+      }
+    ],
+    "payments": [
+      {
+        "payment_id": "PAY-88421-01",
+        "payment_type": "advance",
+        "amount": 4000.0,
+        "currency": "USD",
+        "paid_at": "2025-01-22T00:00:00Z",
+        "reference": "WIRE-20250122-4821",
+        "bank_ref": "DB-TXN-882210122",
+        "method": "wire_transfer",
+        "status": "settled",
+        "notes": "30% advance as per contract milestone 1",
+        "reconciled": true,
+        "reconciled_at": "2025-01-23T09:00:00Z",
+        "reconciled_by": "EMP-09341"
+      },
+      {
+        "payment_id": "PAY-88421-02",
+        "payment_type": "partial",
+        "amount": "$6,400.00",
+        "currency": "USD",
+        "paid_at": "10/02/2025",
+        "reference": "WIRE-20250210-5021",
+        "bank_ref": null,
+        "method": "wire_transfer",
+        "status": "processing",
+        "notes": null,
+        "reconciled": "N",
+        "reconciled_at": null,
+        "reconciled_by": null
+      },
+      {
+        "payment_id": "PAY-88421-03",
+        "payment_type": "balance",
+        "amount": 4147.2,
+        "currency": "USD",
+        "paid_at": null,
+        "reference": null,
+        "bank_ref": null,
+        "method": null,
+        "status": "pending",
+        "notes": "Balance on hold pending dispute resolution for line 4",
+        "reconciled": false,
+        "reconciled_at": null,
+        "reconciled_by": null
+      }
+    ],
+    "approvals": [
+      {
+        "approval_id": "APPR-88421-01",
+        "approval_level": 1,
+        "approver_id": "EMP-03201",
+        "approver_name": "Ravi Shankar",
+        "role": "Procurement Manager",
+        "status": "approved",
+        "requested_at": "2025-01-19T14:00:00Z",
+        "actioned_at": "2025-01-19T16:30:00Z",
+        "comments": "Approved — aligns with Q1 capex plan",
+        "digital_signature_ref": "ESIGN-2025-0441A",
+        "is_delegated": false,
+        "delegated_from": null
+      },
+      {
+        "approval_id": "APPR-88421-02",
+        "approval_level": 2,
+        "approver_id": "EMP-01102",
+        "approver_name": "Nadia Okonkwo",
+        "role": "Finance Director",
+        "status": "approved",
+        "requested_at": "2025-01-19T16:35:00Z",
+        "actioned_at": "2025-01-20T09:00:00Z",
+        "comments": null,
+        "digital_signature_ref": "ESIGN-2025-0441B",
+        "is_delegated": "1",
+        "delegated_from": "EMP-01100"
+      },
+      {
+        "approval_id": "APPR-88421-03",
+        "approval_level": 3,
+        "approver_id": "EMP-00042",
+        "approver_name": "  James Brown  ",
+        "role": "CEO",
+        "status": "pending",
+        "requested_at": "2025-01-20T09:05:00Z",
+        "actioned_at": null,
+        "comments": null,
+        "digital_signature_ref": null,
+        "is_delegated": false,
+        "delegated_from": null
+      }
+    ],
+    "audit_log": [
+      {
+        "log_id": "LOG-88421-001",
+        "event_type": "order_created",
+        "occurred_at": "2025-01-19T13:45:00+05:30",
+        "actor_id": "EMP-04821",
+        "actor_name": "Priya Nair",
+        "actor_role": "Procurement Officer",
+        "description": "Purchase order created from approved requisition REQ-2025-0312",
+        "previous_value": null,
+        "new_value": "status=draft",
+        "ip_address": "10.0.4.21",
+        "session_id": "SES-A9821041",
+        "metadata": {
+          "requisition_id": "REQ-2025-0312",
+          "erp_sync": true,
+          "erp_doc_no": null
+        }
+      },
+      {
+        "log_id": "LOG-88421-002",
+        "event_type": "approval_submitted",
+        "occurred_at": 1737298200000,
+        "actor_id": "EMP-04821",
+        "actor_name": "Priya Nair",
+        "actor_role": "Procurement Officer",
+        "description": "Submitted for approval workflow",
+        "previous_value": "status=draft",
+        "new_value": "status=pending_approval",
+        "ip_address": "10.0.4.21",
+        "session_id": "SES-A9821041",
+        "metadata": {
+          "workflow_id": "WF-PROC-L3",
+          "erp_sync": true,
+          "erp_doc_no": "SAP-PO-88421"
+        }
+      },
+      {
+        "log_id": "LOG-88421-003",
+        "event_type": "line_item_disputed",
+        "occurred_at": "Feb 20 2025 11:30 AM",
+        "actor_id": "EMP-09341",
+        "actor_name": "Felix Garcia",
+        "actor_role": "AP Accountant",
+        "description": "Line 4 (SVC-TRAVEL-01) flagged as disputed — not pre-approved",
+        "previous_value": "line_4_status=received",
+        "new_value": "line_4_status=disputed",
+        "ip_address": "10.0.9.41",
+        "session_id": "SES-F0934102",
+        "metadata": {
+          "dispute_ref": "DISP-2025-0044",
+          "erp_sync": false,
+          "erp_doc_no": null
+        }
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-01-19T13:45:22+05:30",
+      "created_by": "EMP-04821",
+      "updated_at": "2025-02-20T11:35:00+05:30",
+      "updated_by": "EMP-09341",
+      "version": 7,
+      "source_system": "SAP-S4HANA",
+      "erp_doc_number": "SAP-PO-88421",
+      "erp_sync_status": "partial",
+      "erp_last_sync_at": "2025-01-20T11:10:00Z",
+      "is_archived": false,
+      "is_deleted": false,
+      "data_quality": {
+        "completeness_score": 0.87,
+        "has_gaps": true,
+        "flagged_fields": [
+          "billing_address",
+          "po_number",
+          "line_items[3].part_number"
+        ],
+        "validation_run_at": "2025-02-27T14:41:55Z",
+        "validation_version": "v2.1"
+      },
+      "custom_attributes": {
+        "project_code": "PROJ-INFRA-2025-Q1",
+        "capex_budget_ref": "CAPEX-2025-MFG-002",
+        "strategic_initiative": "Manufacturing Capacity Expansion",
+        "risk_flag": null
+      }
+    },
+    "_experimental_score": 0.912,
+    "_pipeline_trace_id": "TRC-A8F21-9921"
+  }
+}
